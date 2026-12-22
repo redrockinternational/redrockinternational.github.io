@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Playbook · Participant workbook | Redrock International</title>
+<meta name="description" content="Online participant workbook: copy the prompts, fill in the worksheets, keep it as a PDF.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar"><button type="button" id="prev" aria-label="Previous page">‹</button><label><span class="vh">Go to page</span><select id="go"><option value="1">1 · Cover</option><option value="2">2 · Table of contents</option><option value="3">3 · Who we are</option><option value="4">4 · Our methodology</option><option value="5">5 · How to use this workbook</option><option value="6">6 · Module 1: Understanding GenAI</option><option value="7">7 · Six ideas to keep</option><option value="8">8 · A prompt is a brief, not a question</option><option value="9">9 · Your tasks: bad vs good</option><option value="10">10 · Your tasks 4 to 6</option><option value="11">11 · Your tasks 7 and 8, and fix your own</option><option value="12">12 · Five rules and your own CLEAR prompt</option><option value="13">13 · Module 1: four things to keep</option><option value="14">14 · Module 2: Meet your AI team</option><option value="15">15 · Your AI team</option><option value="16">16 · Slice it. Test it. Cast it.</option><option value="17">17 · Your turn: slice your own task</option><option value="18">18 · The Nerd · Claude</option><option value="19">19 · The Nerd: tasks 1 to 3</option><option value="20">20 · The Nerd: tasks 4 and 5</option><option value="21">21 · The Nerd: complaints report and Excel</option><option value="22">22 · The Artist · ChatGPT</option><option value="23">23 · The Artist: your turn</option><option value="24">24 · Six needs, six recipes</option><option value="25">25 · Recipes 3 and 4</option><option value="26">26 · Recipes 5 and 6</option><option value="27">27 · Your turn: pick two recipes</option><option value="28">28 · The Librarian · Gemini Notebook</option><option value="29">29 · The Journalist · Perplexity</option><option value="30">30 · The Designer · Gamma</option><option value="31">31 · The Secretary · Otter</option><option value="32">32 · The Office Colleague · Copilot</option><option value="33">33 · The Scout · Apollo</option><option value="34">34 · Module 2: four things to keep</option><option value="35">35 · Module 3: Use it safely</option><option value="36">36 · Three things that go wrong</option><option value="37">37 · The red line and four questions</option><option value="38">38 · Scenario cards A to H</option><option value="39">39 · Module 4: Bring your team</option><option value="40">40 · Four stages, 30 days</option><option value="41">41 · Micro-sprints, experiments, momentum</option><option value="42">42 · Leading through AI: three scenarios</option><option value="43">43 · Your 30-day plan</option><option value="44">44 · My SMART goals</option><option value="45">45 · One commitment and take-home card</option><option value="46">46 · My notes</option><option value="47">47 · AI Startup Sprint: the brief</option><option value="48">48 · AI Startup Sprint: your pitch</option></select></label>
+<button type="button" id="next" aria-label="Next page">›</button><span id="status" role="status"></span><button type="button" class="main" data-print>Save as PDF</button></div>
+<form id="workbook" autocomplete="off">
+<main>
+<section class="page cover" id="p1" aria-label="Page 1">
+<div class="cl"><img class="logo" src="img/logo.png" alt="Redrock International" width="400" height="70">
+<div><p class="k">Participant workbook</p>
+<h1>AI Playbook <em>for First Line Managers</em></h1><p class="lead">One day. Your real tasks. Your AI team.</p>
+</div>
+<div class="g g3"><label class="ln "><span>Name</span><input type="text" name="name" dir="auto"></label>
+<label class="ln "><span>Department</span><input type="text" name="department" dir="auto"></label>
+<label class="ln "><span>Date</span><input type="text" name="date" dir="auto"></label>
+</div>
+</div>
+<img class="art" src="img/cover-art.png" alt="">
+</section>
+<section class="page" id="p2" aria-label="Page 2"><div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Contents <i>02</i></b></div>
+<h2>Table of contents</h2>
+<nav aria-label="Contents"><h3>Start here</h3>
+<a class="tl" href="#p5"><span>How to use this workbook</span><i>05</i></a><h3>Module 1 · Understanding GenAI</h3>
+<a class="tl" href="#p7"><span>Six ideas to keep</span><i>07</i></a><a class="tl" href="#p8"><span>A brief, not a question: CLEAR</span><i>08</i></a><a class="tl" href="#p9"><span>Your tasks: bad vs good prompts</span><i>09</i></a><a class="tl" href="#p12"><span>Five rules and your own CLEAR prompt</span><i>12</i></a><h3>Module 2 · Your AI team</h3>
+<a class="tl" href="#p15"><span>Your AI team</span><i>15</i></a><a class="tl" href="#p16"><span>Slice it, test it, cast it</span><i>16</i></a><a class="tl" href="#p17"><span>Your turn: slice your own task</span><i>17</i></a><a class="tl" href="#p18"><span>The Nerd · Claude</span><i>18</i></a><a class="tl" href="#p22"><span>The Artist · ChatGPT</span><i>22</i></a><a class="tl" href="#p24"><span>Six recipes for your top needs</span><i>24</i></a><a class="tl" href="#p28"><span>The specialists</span><i>28</i></a><h3>Module 3 · Use it safely</h3>
+<a class="tl" href="#p36"><span>Three things that go wrong</span><i>36</i></a><a class="tl" href="#p37"><span>The red line and four questions</span><i>37</i></a><a class="tl" href="#p38"><span>Your turn: OK, not OK, or OK if…?</span><i>38</i></a><h3>Module 4 · Bring your team</h3>
+<a class="tl" href="#p40"><span>Four stages, 30 days</span><i>40</i></a><a class="tl" href="#p42"><span>Leading through AI: three scenarios</span><i>42</i></a><a class="tl" href="#p43"><span>Your 30-day plan</span><i>43</i></a><a class="tl" href="#p44"><span>My SMART goals</span><i>44</i></a><h3>Close</h3>
+<a class="tl" href="#p45"><span>One commitment and your take-home card</span><i>45</i></a><a class="tl" href="#p46"><span>My notes</span><i>46</i></a><h3>AI Startup Sprint</h3>
+<a class="tl" href="#p47"><span>The brief, roles and rounds</span><i>47</i></a><a class="tl" href="#p48"><span>Your pitch</span><i>48</i></a></nav></section>
+<section class="page full" id="p3" aria-label="Page 3"><img src="img/who-we-are.jpg" width="778" height="1100" loading="lazy" alt="Who we are. RRI has been working to develop people as well as organizations since 1993. We focus on the attitudes, skills, behaviours and structures which make great teams and leaders. Values: authentic, creative, relational, adventurous, transformational."></section>
+<section class="page full" id="p4" aria-label="Page 4"><img src="img/methodology.jpg" width="778" height="1100" loading="lazy" alt="Our methodology. We use experiential learning: the emotional landscape, real behavioural patterns, real confidence, encouragement and self-esteem, and solving practical and fun problems together. The pyramid runs from 10% of what we read to 90% of what we both say and do."></section>
+<section class="page " id="p5" aria-label="Page 5">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Start here <i>05</i></b></div>
+<div class="ttl"><div><p class="k">Start here</p>
+<h2>How to use this workbook</h2>
+</div>
+</div>
+<p class="lead">It follows the day, page by page. When the trainer says a page number, choose it from the bar at the top.</p>
+<div class="g g4 "><div class="box num"><p class="k">1</p>
+<h4>Read</h4><p>The key idea from each module, in plain words.</p>
+</div>
+<div class="box num"><p class="k">2</p>
+<h4>Copy</h4><p>Every prompt has a Copy button, ready to paste.</p>
+</div>
+<div class="box num"><p class="k">3</p>
+<h4>Write</h4><p>Worksheets for the tasks you do on your own. They save by themselves.</p>
+</div>
+<div class="box num"><p class="k">4</p>
+<h4>Keep</h4><p>Save it all as a PDF at the end, with your answers in it.</p>
+</div>
+</div>
+<h3>Today, in five parts</h3>
+<div class="g g2 "><a class="box part" href="#p6"><i>I</i><span><b>How GenAI works</b>What it is, how it learns, and how to brief it.</span></a><a class="box part" href="#p14"><i>II</i><span><b>Your AI team</b>Slice your tasks; meet the Nerd, the Artist and six specialists.</span></a><a class="box part" href="#p35"><i>III</i><span><b>Safe and trustworthy AI</b>Three risks, the red line, four questions.</span></a><a class="box part" href="#p39"><i>IV</i><span><b>An AI-ready team</b>Your 30-day plan to bring your team along.</span></a><a class="box part" href="#p47"><i>V</i><span><b>Build a company with AI</b>The AI Startup Sprint: your table, 70 minutes, a panel of investors.</span></a></div>
+<h3>Practice files</h3>
+<p>Every task uses the <b>demo kit</b>: made-up files for a fictional Branch 07 (shift reports, a late-delivery email, an offer sheet, a returns procedure, messy shift notes, a complaints report and a KPI sheet). Safe to use in any tool.</p>
+<h3>Where your answers go</h3>
+<p>They are saved in this browser, on this device only. Nobody else can see them, and they won’t appear on another phone or laptop.</p>
+<div class="dark"><p class="k">One rule for the whole day</p>
+<p class="big">Use only the demo kit or made-up data. Never paste customer, employee or confidential Orange data into any AI tool.</p>
+<p>Orange’s own information security policy always comes first.</p>
+</div>
+</section>
+<section class="page " id="p6" aria-label="Page 6">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · Understanding GenAI <i>06</i></b></div>
+
+<img class="hero" src="img/module-1.jpg" alt="" loading="lazy"><p class="k bar">Module 1</p>
+<h2>Understanding GenAI</h2>
+<p class="lead">What an AI algorithm is, how GenAI works, and where you fit in.</p>
+<h4 class="k">By the end of this module you can</h4><ul class="dots"><li>Explain in plain words how a model learns and why it predicts the next word.</li><li>Name where AI is great and where it goes wrong, so you know when to check.</li><li>Write a brief, not a question, using CLEAR.</li><li>Turn a weak prompt into a strong one.</li></ul>
+<h3>Key concepts: my notes</h3>
+<label class="kc"><span><b>How a model learns</b>Data + algorithm = model · guess, check, adjust, repeat</span><textarea name="p6-note-1" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>Next-word prediction</b>It predicts what sounds right, not what is right</span><textarea name="p6-note-2" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>Great at / not so great at</b>Where AI saves time, where it fails</span><textarea name="p6-note-3" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>AI drafts, you decide</b>Companion, not replacement</span><textarea name="p6-note-4" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>CLEAR</b>Context · Level · Expectation · Action · Result format</span><textarea name="p6-note-5" dir="auto" rows="2"></textarea></label>
+</section>
+<section class="page " id="p7" aria-label="Page 7">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · Understanding GenAI <i>07</i></b></div>
+<div class="ttl"><div><p class="k">How GenAI works</p>
+<h2>Six ideas to keep</h2>
+</div>
+</div>
+<div class="g g2 "><div class="box idea"><i>1</i><div><h4>AI learns a bit like you do</h4><p>It takes in examples, learns, spots patterns, then predicts. But it has no experience, feelings or judgement of its own. That’s why it needs you.</p>
+</div>
+</div>
+<div class="box idea"><i>2</i><div><h4>The algorithm learns the rules itself</h4><p>Normal software follows rules a person wrote. AI studies thousands of examples and finds the rules.</p>
+</div>
+</div>
+<div class="box idea"><i>3</i><div><h4>Data + algorithm = model</h4><p>What it learns is called a model. That’s what people mean by “the AI”.</p>
+</div>
+</div>
+<div class="box idea"><i>4</i><div><h4>Guess. Check. Adjust. Repeat.</h4><p>Millions of times, like a new hire learning from feedback.</p>
+</div>
+</div>
+<div class="box idea"><i>5</i><div><h4>It predicts the next word</h4><p>It learned one skill: predicting the next word. Patterns of language, not a database of facts.</p>
+</div>
+</div>
+<div class="box idea"><i>6</i><div><h4>It predicts what sounds right, not what is right</h4><p>That’s why it writes so well, and why it can be confidently wrong.</p>
+</div>
+</div>
+</div>
+<div class="g g2 "><div class="box "><p class="k">Great at</p>
+<ul class="dots"><li>Drafting and rewriting</li><li>Summarising long documents</li><li>Brainstorming options</li><li>Arabic–English translation</li></ul>
+</div>
+<div class="box "><p class="k g">Not so great at</p>
+<ul class="dots"><li>Exact facts it hasn’t checked</li><li>Your context, unless you give it</li><li>Knowing when it’s wrong</li><li>Judgement and accountability</li></ul>
+</div>
+</div>
+<div class="g g2 "><div class="box "><header><h4>It connects the dots</h4></header>
+<p>It links small clues into a prediction, like the wedding ads that appear before you tell anyone. The same skill can spot a customer about to leave.</p>
+</div>
+<div class="box "><header><h4>You’re already using AI</h4></header>
+<p>Predictive, classification, anomaly detection, recommendation, speech and language, computer vision. Today’s focus is two more: <b>generative</b>, which writes for you, and <b>agentic</b>, which does for you.</p>
+</div>
+</div>
+<div class="box "><header><h4>Where it fits in your week</h4></header>
+<dl class="kv"><dt>Care</dt><dd>Complaint reply drafts, weekly call-trend summaries</dd><dt>Retail</dt><dd>Offer flyers, staff briefings, shift plans</dd><dt>Network</dt><dd>Incident summaries, site follow-up reports</dd><dt>Finance</dt><dd>Memo tables, trend checks</dd><dt>ELOB</dt><dd>Client proposals, account research</dd></dl>
+</div>
+<div class="dark"><p class="big">AI drafts. <em>You decide.</em></p>
+<p>AI makes a good manager faster. It doesn’t make a manager unnecessary.</p>
+</div>
+</section>
+<section class="page " id="p8" aria-label="Page 8">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · How to talk to AI <i>08</i></b></div>
+<div class="ttl"><div><p class="k">How to talk to AI</p>
+<h2>A prompt is a brief, not a question</h2>
+</div>
+</div>
+<div class="g g2 "><div class="box "><p class="k g">A question</p>
+<h4>“What should I write to my team?”</h4><p>It has to guess everything, so you get a generic answer.</p>
+</div>
+<div class="box strong"><p class="k">A brief</p>
+<h4>Brief it like a smart new colleague.</h4><p>Bright and fast, but knows nothing about your team, your customers or Orange.</p>
+</div>
+</div>
+<div class="box redh"><header><h4>Make it CLEAR</h4><span class=tag>Five parts</span></header>
+<div class="cl5"><i>C</i><span><b>Context</b>Who you are and the situation</span><em>“I manage a 14-person retail team in Cairo…”</em></div>
+<div class="cl5"><i>L</i><span><b>Level</b>Who it’s for, tone and detail</span><em>“…for frontline staff, simple and friendly…”</em></div>
+<div class="cl5"><i>E</i><span><b>Expectation</b>What a good result looks like</span><em>“…they should feel the change is fair…”</em></div>
+<div class="cl5"><i>A</i><span><b>Action</b>The exact task, starting with a verb</span><em>“…write an email announcing the new shifts…”</em></div>
+<div class="cl5"><i>R</i><span><b>Result format</b>Length, layout, language</span><em>“…under 120 words, Arabic and English.”</em></div>
+</div>
+<h3>Before and after: same task, two prompts</h3>
+<div class="box "><p class="k g">Before</p>
+<p><s>“Write an email about the new shift schedule.”</s></p>
+</div>
+<div class="box strong"><figure class="prompt open"><figcaption>After</figcaption><blockquote class="after"><b data-l="C"></b>I manage a 14-person retail team in Cairo. <b data-l="L"></b>Write for frontline staff, simple and friendly. <b data-l="E"></b>They should understand the change and feel it’s fair. <b data-l="A"></b>Write an email announcing the new shift schedule from 1 December. <b data-l="R"></b>Under 120 words, three short paragraphs, end with who to ask, in Arabic and English.</blockquote></figure>
+</div>
+</section>
+<section class="page " id="p9" aria-label="Page 9">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · Your tasks <i>09</i></b></div>
+<div class="ttl"><div><p class="k">Your tasks</p>
+<h2>Your tasks: bad vs good</h2>
+</div>
+<span class=tag>Keep these</span></div>
+<div class="box "><header><i>1</i><h4>Summarising a long report</h4><span class=tag>51 managers <em>The Nerd</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">“Summarise this.”</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>I’m a Customer Care team leader at Orange Egypt. Summarise the attached monthly quality report for my director, who has two minutes to read it. Focus on what changed versus last month and anything that needs a decision from me. Give me 5 bullets, then 3 suggested actions.</blockquote></figure>
+</dd></dl>
+<p class="why"><b>Why it works:</b> The reader and the focus decide what a good summary is.</p>
+</div>
+<div class="box "><header><i>2</i><h4>Rephrasing a formal email</h4><span class=tag>Written in <em>The Nerd</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">“Make this email more formal.”</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>Rewrite this email to a senior manager in another department. I need their team’s data by Thursday. Polite but direct, under 120 words, keep all the facts. Give me two versions: one softer, one firmer.</blockquote></figure>
+</dd></dl>
+<p class="why"><b>Why it works:</b> Tone depends on who it’s for and what you need from them.</p>
+</div>
+<div class="box "><header><i>3</i><h4>Replying to a complaint</h4><span class=tag>18 managers <em>The Nerd</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">“Reply to this angry customer.”</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>I’m a Care supervisor. A customer was charged twice for a bundle and is angry. Draft a reply that apologises once, explains the refund in plain words, and says it will arrive within [X] working days. Warm, not robotic, under 100 words. Don’t promise anything beyond this policy: [paste rule].</blockquote></figure>
+</dd></dl>
+<p class="why"><b>Why it works:</b> You set the limits, so it can’t over-promise. Remove names and numbers first.</p>
+</div>
+</section>
+<section class="page " id="p10" aria-label="Page 10">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · Your tasks <i>10</i></b></div>
+
+<div class="box "><header><i>4</i><h4>Building a presentation</h4><span class=tag>46 managers <em>The Artist</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">“Make me a presentation about our new process.”</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>My audience is my frontline team, 20 minutes before their shift. The one message: the new activation process cuts the steps from 7 to 4. Give me an 8-slide storyline, one idea per slide, and suggest a visual for each slide instead of bullet points.</blockquote></figure>
+</dd></dl>
+<p class="why"><b>Why it works:</b> Story first, design second: then hand the storyline to the Designer.</p>
+</div>
+<div class="box "><header><i>5</i><h4>Meeting notes and actions</h4><span class=tag>37 managers <em>The Secretary + The Nerd</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">“Summarise this meeting.”</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>Below is the transcript of our weekly branch meeting. List: 1) decisions made, 2) actions in a table with owner, task and deadline, 3) open questions. If an owner or deadline wasn’t said, write ‘not agreed’. Don’t guess.</blockquote></figure>
+</dd></dl>
+<p class="why"><b>Why it works:</b> A fixed structure, and you forbid guessing.</p>
+</div>
+<div class="box "><header><i>6</i><h4>Preparing a feedback talk</h4><span class=tag>25 managers <em>The Nerd, then The Artist’s voice</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">“How do I give feedback to a lazy employee?”</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>Help me prepare a feedback conversation with a team member whose handling time rose from 6 to 9 minutes in a month. Use situation, behaviour, impact. Give me an opening line, three questions to understand the cause, and a way to agree one next step.</blockquote></figure>
+<figure class="prompt"><figcaption>Then</figcaption><blockquote>Now play the employee, a bit defensive, so I can practise.</blockquote></figure>
+</dd></dl>
+<p class="why"><b>Why it works:</b> Facts instead of labels, a structure, and a rehearsal. No names or appraisal data.</p>
+</div>
+</section>
+<section class="page " id="p11" aria-label="Page 11">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · Your tasks <i>11</i></b></div>
+
+<div class="box "><header><i>7</i><h4>Daily monitoring of 500+ items</h4><span class=tag>Written in <em>The Nerd</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">“Tell me if anything is wrong.”</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>The file has columns item, date and value for 500 items. Flag any item where today’s value differs by more than 20% from its 7-day average. Give a table of flagged items with today’s value, the average and the % change, sorted by size. Show the formula you used.</blockquote></figure>
+</dd></dl>
+<p class="why"><b>Why it works:</b> You define “abnormal”. AI can’t guess it. Then schedule it every morning.</p>
+</div>
+<div class="box "><header><i>8</i><h4>100+ memos a week into Excel</h4><span class=tag>Written in <em>The Nerd</em></span></header>
+<dl class="bg"><dt>Bad</dt><dd class="bad">Typing each memo by hand, or asking about one memo at a time.</dd><dt class="r">Good</dt><dd><figure class="prompt"><figcaption></figcaption><blockquote>Turn the memos below into a table with columns Name, Amount, Description. One row per memo. If anything is unclear, put ‘?’ in that cell and don’t guess.</blockquote></figure>
+<p class="small">Saved as a Project, reused every week.</p>
+</dd></dl>
+<p class="why"><b>Why it works:</b> Build once, reuse weekly, always check the amounts. Ask before using finance data.</p>
+</div>
+<div class="box strong redh"><header><h4>Your turn: fix one of your own</h4><span class=tag>On your own · 5 min</span></header>
+<p>Write a weak prompt you have really used. Then rewrite it the good way, and note why it works.</p>
+<label class="ar "><span>Bad</span><textarea name="p11-bad" dir="auto" rows="2"></textarea></label>
+<label class="ar red"><span>Good</span><textarea name="p11-good" dir="auto" rows="4"></textarea></label>
+<label class="ar "><span>Why it works</span><textarea name="p11-why" dir="auto" rows="2"></textarea></label>
+</div>
+</section>
+<section class="page " id="p12" aria-label="Page 12">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · How to talk to AI <i>12</i></b></div>
+<div class="ttl"><div><p class="k">How to talk to AI</p>
+<h2>Five rules behind every good prompt</h2>
+</div>
+</div>
+<div class="box "><div class="rule"><i>1</i><span><b>Say who you are and who it’s for.</b>The same summary for a director and a new agent should look different.</span></div>
+<div class="rule"><i>2</i><span><b>Give it your material.</b>Paste the notes, the policy or the file. It only knows what you give it.</span></div>
+<div class="rule"><i>3</i><span><b>Define “good”.</b>Abnormal means more than 20%; short means under 120 words.</span></div>
+<div class="rule"><i>4</i><span><b>Fix the format.</b>A table, 5 bullets, Arabic and English.</span></div>
+<div class="rule"><i>5</i><span><b>Forbid guessing, and check.</b>Ask for ‘not found’ or ‘?’, and for its working.</span></div>
+</div>
+<div class="ttl sub"><h2>Your turn: write your own</h2>
+<span class="tag">On your own · 5 min</span></div>
+<p>Pick one real task from your week. Build the brief one letter at a time. The full prompt writes itself below; edit it, then try it in the Nerd or the Artist.</p>
+<div class="box strong"><label class="ln "><span><b>My task</b></span><input type="text" name="p12-task" dir="auto"></label>
+<label class="cf"><i aria-hidden="true">C</i><span>Context</span><textarea name="p12-c" dir="auto" rows="1"></textarea></label>
+<label class="cf"><i aria-hidden="true">L</i><span>Level</span><textarea name="p12-l" dir="auto" rows="1"></textarea></label>
+<label class="cf"><i aria-hidden="true">E</i><span>Expectation</span><textarea name="p12-e" dir="auto" rows="1"></textarea></label>
+<label class="cf"><i aria-hidden="true">A</i><span>Action</span><textarea name="p12-a" dir="auto" rows="1"></textarea></label>
+<label class="cf"><i aria-hidden="true">R</i><span>Result format</span><textarea name="p12-r" dir="auto" rows="1"></textarea></label>
+</div>
+<div class="box copyfield"><label class="ar "><span><b>My full CLEAR prompt</b></span><textarea name="p12-full" dir="auto" rows="5"></textarea></label>
+</div>
+</section>
+<section class="page " id="p13" aria-label="Page 13">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 1 · Keep it <i>13</i></b></div>
+<div class="ttl"><div><p class="k">Keep it</p>
+<h2>Module 1: four things to keep</h2>
+</div>
+</div>
+<div class="box strong redh"><header><h4>Before we move on</h4></header>
+<div class="g g2 four"><div><i>I</i><h4>AI learns patterns from examples.</h4><p>What it learns is a model, not a database of facts.</p>
+</div>
+<div><i>II</i><h4>It predicts what sounds right.</h4><p>So it can be confidently wrong. Always check.</p>
+</div>
+<div><i>III</i><h4>AI drafts. You decide.</h4><p>Context, judgement and accountability stay with you.</p>
+</div>
+<div><i>IV</i><h4>Give it a brief, not a question.</h4><p>Make it CLEAR: context, level, expectation, action, result format.</p>
+</div>
+</div>
+</div>
+<div class="reflect"><p class="k">Reflect &amp; discuss <span class="tag">3 minutes</span></p>
+<label class="ar q"><span>Where in my job could a confident but wrong AI answer cause real damage?</span><textarea name="p13-reflect-1" dir="auto" rows="2" placeholder="Your thoughts"></textarea></label>
+<label class="ar q"><span>Which task of mine would improve most with a proper CLEAR brief?</span><textarea name="p13-reflect-2" dir="auto" rows="2" placeholder="Your thoughts"></textarea></label>
+<label class="ar red"><span>My key takeaway from this module</span><textarea name="p13-takeaway" dir="auto" rows="2"></textarea></label>
+<label class="ar red"><span>My notes</span><textarea name="p13-notes" dir="auto" rows="4"></textarea></label>
+</div>
+</section>
+<section class="page " id="p14" aria-label="Page 14">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Choosing the right tool <i>14</i></b></div>
+
+<img class="hero" src="img/module-2.jpg" alt="" loading="lazy"><p class="k bar">Module 2</p>
+<h2>Meet your AI team</h2>
+<p class="lead">Don’t ask “Which AI should I use?” Ask: which part of my task can AI do, and who is best at it?</p>
+<h4 class="k">By the end of this module you can</h4><ul class="dots"><li>Slice a real task and test which pieces AI can do, help with, or not touch.</li><li>Use the main features of the Nerd (Claude) and the Artist (ChatGPT).</li><li>Pick the right specialist for a job, from the Librarian to the Scout.</li><li>Run a recipe and check the result before you use it.</li></ul>
+<h3>Key concepts: my notes</h3>
+<label class="kc"><span><b>Slice · test · cast</b><i class="d f" role="img" aria-label="AI does it"></i> <i class="d h" role="img" aria-label="AI helps"></i> <i class="d o" role="img" aria-label="You only"></i> and the jagged frontier</span><textarea name="p14-note-1" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>The Nerd</b>Projects · skills · connectors · Excel</span><textarea name="p14-note-2" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>The Artist</b>Images · Canva · projects · files</span><textarea name="p14-note-3" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>The specialists</b>Who I would call, and when</span><textarea name="p14-note-4" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>Recipes</b>Right tool, clear prompt, your check</span><textarea name="p14-note-5" dir="auto" rows="2"></textarea></label>
+</section>
+<section class="page " id="p15" aria-label="Page 15">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Your AI team <i>15</i></b></div>
+<div class="ttl"><div><p class="k">Your AI team</p>
+<h2>Your AI team</h2>
+</div>
+</div>
+<h4>Two stars do a bit of everything</h4><div class="g g2 "><a class="box tm strong" href="#p18"><img src="img/nerd.jpg" alt="" loading="lazy"><span><b>The Nerd</b><em>Claude</em>Reads long documents, writes carefully, analyses and builds.</span></a><a class="box tm strong" href="#p22"><img src="img/artist.jpg" alt="" loading="lazy"><span><b>The Artist</b><em>ChatGPT</em>Ideas, images, voice and designs with Canva.</span></a></div>
+<h4>Six specialists: call them for one kind of job</h4><div class="g g3 "><a class="box tm " href="#p28"><img src="img/librarian.jpg" alt="" loading="lazy"><span><b>The Librarian</b><em>Gemini Notebook</em>Answers only from your files.</span></a><a class="box tm " href="#p29"><img src="img/journalist.jpg" alt="" loading="lazy"><span><b>The Journalist</b><em>Perplexity</em>Web research, with sources.</span></a><a class="box tm " href="#p30"><img src="img/designer.jpg" alt="" loading="lazy"><span><b>The Designer</b><em>Gamma · Canva</em>Turns content into slides.</span></a><a class="box tm " href="#p31"><img src="img/secretary.jpg" alt="" loading="lazy"><span><b>The Secretary</b><em>Otter · Fireflies</em>Meeting notes and actions.</span></a><a class="box tm " href="#p32"><img src="img/office.jpg" alt="" loading="lazy"><span><b>The Office Colleague</b><em>Copilot</em>Inside Word, Excel and Teams.</span></a><a class="box tm " href="#p33"><img src="img/scout.jpg" alt="" loading="lazy"><span><b>The Scout</b><em>Apollo</em>Finds companies and contacts.</span></a></div>
+<h3>Who to call for what</h3>
+<dl class="kv wide"><dt>Summarise a long report</dt><dd><b>The Nerd</b> Claude</dd><dt>Build a presentation</dt><dd><b>The Artist + The Designer</b> ChatGPT, Canva, Gamma</dd><dt>Write a careful email</dt><dd><b>The Nerd</b> Claude</dd><dt>Brainstorm solutions</dt><dd><b>The Artist</b> ChatGPT</dd><dt>Meeting notes and actions</dt><dd><b>The Secretary</b> Fireflies, Otter</dd><dt>Analyse a KPI sheet</dt><dd><b>The Nerd or The Artist</b> Claude, ChatGPT</dd><dt>Answer from our procedures</dt><dd><b>The Librarian</b> Gemini Notebook (was NotebookLM)</dd></dl>
+<p class="end"><b>Words and numbers: the Nerd. Pictures and designs: the Artist.</b> Not sure? Run it in both, and keep the one you would actually use.</p>
+</section>
+<section class="page " id="p16" aria-label="Page 16">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Slice it <i>16</i></b></div>
+<div class="ttl"><div><p class="k">Slice it</p>
+<h2>Slice it. Test it. Cast it.</h2>
+</div>
+</div>
+<div class="box "><div class="stat"><strong>80%</strong><p>of workers have at least 10% of their tasks that GenAI could do in half the time, at the same quality. <b>So AI doesn’t take over your job. It takes over some tasks in it.</b><small>Eloundou, Manning, Mishkin &amp; Rock, “GPTs are GPTs”, 2023</small></p>
+</div>
+</div>
+<div class="g g3 "><div class="box num"><p class="k">1</p>
+<h4>Slice</h4><p>Break the task into small pieces, each one clear action.</p>
+<small>Hierarchical Task Analysis · Annett &amp; Duncan, 1967</small></div>
+<div class="box num"><p class="k">2</p>
+<h4>Test</h4><p>Ask: could AI do this piece twice as fast, just as well?</p>
+<small>Task exposure test · Eloundou et al., 2023</small></div>
+<div class="box num"><p class="k">3</p>
+<h4>Cast</h4><p>Give each piece to the right team member, or keep it.</p>
+<small>Centaurs &amp; Cyborgs · Dell’Acqua et al., 2023</small></div>
+</div>
+<div class="box "><header><h4>Step 1 · Slice: goal → sub-goals → actions</h4></header>
+<div class="g g3 "><div class="box wash"><p class="k">Get the data</p>
+<p>Export the KPI file</p>
+</div>
+<div class="box wash"><p class="k">Understand it</p>
+<p>Spot trends and drops · Find the root causes</p>
+</div>
+<div class="box wash"><p class="k">Share it</p>
+<p>Write the summary · Build the slides · Present and coach</p>
+</div>
+</div>
+<p class="small">Goal: monthly KPI review for my team. Keep breaking it down until each piece starts with <b>one clear verb</b>.</p>
+</div>
+<div class="box "><header><h4>Step 2 · Test each piece</h4></header>
+<div class="g g3 "><div><h4><i class="d f" role="img" aria-label="AI does it"></i> AI does it</h4><p>You check the result.</p>
+</div>
+<div><h4><i class="d h" role="img" aria-label="AI helps"></i> AI helps</h4><p>You lead, AI supports.</p>
+</div>
+<div><h4><i class="d o" role="img" aria-label="You only"></i> You only</h4><p>Judgement, relationships, decisions.</p>
+</div>
+</div>
+<p class="small">Watch out for the “jagged frontier”: two pieces can look equally hard, yet AI is great at one and bad at the other. When unsure, test it on a small piece first.</p>
+</div>
+<div class="box "><header><h4>Step 3 · Cast: two ways to work with AI</h4></header>
+<div class="g g2 "><div><p class="k">The Centaur</p>
+<p>Splits the work clearly. “AI writes the summary. I find the root causes.” Each piece has one owner.</p>
+</div>
+<div><p class="k">The Cyborg</p>
+<p>Works hand in hand: draft, question, improve, repeat.</p>
+</div>
+</div>
+<p class="small">Both work. Start as a <b>Centaur</b>: it’s easier to check who did what.</p>
+</div>
+</section>
+<section class="page " id="p17" aria-label="Page 17">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Slice it <i>17</i></b></div>
+<div class="ttl"><div><p class="k">Slice it</p>
+<h2>Your turn: slice your own task</h2>
+</div>
+<span class=tag>On your own · 15 min</span></div>
+<div class="box strong"><label class="ln "><span><b>My task</b></span><input type="text" name="p17-task" dir="auto"></label>
+<label class="ln "><span><b>The goal at the top</b></span><input type="text" name="p17-goal" dir="auto"></label>
+<p class="small">Pick one task you did last week that took over an hour.</p>
+</div>
+<div class="box "><header><h4>My sub-goals</h4><span class=tag>2–4 big steps</span></header>
+<div class="g g3 "><input type="text" name="p17-sub-1" dir="auto" aria-label="Sub-goal 1"><input type="text" name="p17-sub-2" dir="auto" aria-label="Sub-goal 2"><input type="text" name="p17-sub-3" dir="auto" aria-label="Sub-goal 3"></div>
+</div>
+<div class="box "><div class="sl head"><span>#</span><span>Action (start with a verb)</span><span>Test</span><span>Cast: who?</span></div>
+<div class="sl"><i>1</i><input type="text" name="p17-slice-1" dir="auto" aria-label="Slice 1: action"><fieldset class="tst"><legend class="vh">Slice 1: test</legend><label><input type="radio" name="p17-test-1" value="AI does it"><span title="AI does it"><i class="d f" role="img" aria-label="AI does it"></i></span></label>
+<label><input type="radio" name="p17-test-1" value="AI helps"><span title="AI helps"><i class="d h" role="img" aria-label="AI helps"></i></span></label>
+<label><input type="radio" name="p17-test-1" value="You only"><span title="You only"><i class="d o" role="img" aria-label="You only"></i></span></label>
+</fieldset>
+<input type="text" name="p17-cast-1" dir="auto" list="team" placeholder="Who?" aria-label="Slice 1: cast"></div>
+<div class="sl"><i>2</i><input type="text" name="p17-slice-2" dir="auto" aria-label="Slice 2: action"><fieldset class="tst"><legend class="vh">Slice 2: test</legend><label><input type="radio" name="p17-test-2" value="AI does it"><span title="AI does it"><i class="d f" role="img" aria-label="AI does it"></i></span></label>
+<label><input type="radio" name="p17-test-2" value="AI helps"><span title="AI helps"><i class="d h" role="img" aria-label="AI helps"></i></span></label>
+<label><input type="radio" name="p17-test-2" value="You only"><span title="You only"><i class="d o" role="img" aria-label="You only"></i></span></label>
+</fieldset>
+<input type="text" name="p17-cast-2" dir="auto" list="team" placeholder="Who?" aria-label="Slice 2: cast"></div>
+<div class="sl"><i>3</i><input type="text" name="p17-slice-3" dir="auto" aria-label="Slice 3: action"><fieldset class="tst"><legend class="vh">Slice 3: test</legend><label><input type="radio" name="p17-test-3" value="AI does it"><span title="AI does it"><i class="d f" role="img" aria-label="AI does it"></i></span></label>
+<label><input type="radio" name="p17-test-3" value="AI helps"><span title="AI helps"><i class="d h" role="img" aria-label="AI helps"></i></span></label>
+<label><input type="radio" name="p17-test-3" value="You only"><span title="You only"><i class="d o" role="img" aria-label="You only"></i></span></label>
+</fieldset>
+<input type="text" name="p17-cast-3" dir="auto" list="team" placeholder="Who?" aria-label="Slice 3: cast"></div>
+<div class="sl"><i>4</i><input type="text" name="p17-slice-4" dir="auto" aria-label="Slice 4: action"><fieldset class="tst"><legend class="vh">Slice 4: test</legend><label><input type="radio" name="p17-test-4" value="AI does it"><span title="AI does it"><i class="d f" role="img" aria-label="AI does it"></i></span></label>
+<label><input type="radio" name="p17-test-4" value="AI helps"><span title="AI helps"><i class="d h" role="img" aria-label="AI helps"></i></span></label>
+<label><input type="radio" name="p17-test-4" value="You only"><span title="You only"><i class="d o" role="img" aria-label="You only"></i></span></label>
+</fieldset>
+<input type="text" name="p17-cast-4" dir="auto" list="team" placeholder="Who?" aria-label="Slice 4: cast"></div>
+<div class="sl"><i>5</i><input type="text" name="p17-slice-5" dir="auto" aria-label="Slice 5: action"><fieldset class="tst"><legend class="vh">Slice 5: test</legend><label><input type="radio" name="p17-test-5" value="AI does it"><span title="AI does it"><i class="d f" role="img" aria-label="AI does it"></i></span></label>
+<label><input type="radio" name="p17-test-5" value="AI helps"><span title="AI helps"><i class="d h" role="img" aria-label="AI helps"></i></span></label>
+<label><input type="radio" name="p17-test-5" value="You only"><span title="You only"><i class="d o" role="img" aria-label="You only"></i></span></label>
+</fieldset>
+<input type="text" name="p17-cast-5" dir="auto" list="team" placeholder="Who?" aria-label="Slice 5: cast"></div>
+<div class="sl"><i>6</i><input type="text" name="p17-slice-6" dir="auto" aria-label="Slice 6: action"><fieldset class="tst"><legend class="vh">Slice 6: test</legend><label><input type="radio" name="p17-test-6" value="AI does it"><span title="AI does it"><i class="d f" role="img" aria-label="AI does it"></i></span></label>
+<label><input type="radio" name="p17-test-6" value="AI helps"><span title="AI helps"><i class="d h" role="img" aria-label="AI helps"></i></span></label>
+<label><input type="radio" name="p17-test-6" value="You only"><span title="You only"><i class="d o" role="img" aria-label="You only"></i></span></label>
+</fieldset>
+<input type="text" name="p17-cast-6" dir="auto" list="team" placeholder="Who?" aria-label="Slice 6: cast"></div>
+<div class="sl"><i>7</i><input type="text" name="p17-slice-7" dir="auto" aria-label="Slice 7: action"><fieldset class="tst"><legend class="vh">Slice 7: test</legend><label><input type="radio" name="p17-test-7" value="AI does it"><span title="AI does it"><i class="d f" role="img" aria-label="AI does it"></i></span></label>
+<label><input type="radio" name="p17-test-7" value="AI helps"><span title="AI helps"><i class="d h" role="img" aria-label="AI helps"></i></span></label>
+<label><input type="radio" name="p17-test-7" value="You only"><span title="You only"><i class="d o" role="img" aria-label="You only"></i></span></label>
+</fieldset>
+<input type="text" name="p17-cast-7" dir="auto" list="team" placeholder="Who?" aria-label="Slice 7: cast"></div>
+<p class="small"><i class="d f" role="img" aria-label="AI does it"></i> AI does it · <i class="d h" role="img" aria-label="AI helps"></i> AI helps · <i class="d o" role="img" aria-label="You only"></i> You only</p>
+</div>
+<div class="box wash"><header><h4>Worked example · monthly KPI review</h4></header>
+<table class="ex"><tbody><tr><td>Export the KPI file</td><td><i class="d h" role="img" aria-label="AI helps"></i></td><td>You, or the Office Colleague</td></tr><tr><td>Spot trends and drops</td><td><i class="d f" role="img" aria-label="AI does it"></i></td><td>The Nerd or the Artist</td></tr><tr><td>Find the root causes</td><td><i class="d h" role="img" aria-label="AI helps"></i></td><td>You + the Nerd</td></tr><tr><td>Write the summary</td><td><i class="d f" role="img" aria-label="AI does it"></i></td><td>The Nerd</td></tr><tr><td>Build the slides</td><td><i class="d f" role="img" aria-label="AI does it"></i></td><td>The Designer</td></tr><tr><td>Present and coach the team</td><td><i class="d o" role="img" aria-label="You only"></i></td><td>You</td></tr></tbody></table>
+</div>
+<p class="end"><b>Keep this sheet.</b> After the Artist, you run one <i class="d f" role="img" aria-label="AI does it"></i> slice in both stars and compare (<a href="#p23">page 23</a>).</p>
+</section>
+<section class="page " id="p18" aria-label="Page 18">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Nerd <i>18</i></b></div>
+<div class="who"><img src="img/nerd.jpg" alt="" loading="lazy"><div><p class="k">Meet the star · Claude</p>
+<h2>The Nerd</h2>
+</div>
+<a class="site" href="https://claude.ai" target="_blank" rel="noopener">Open claude.ai</a></div>
+<div class="g g3 "><div class="box "><p class="k">Great at</p>
+<p>Long documents and files · careful writing · analysing Excel · building things you can use.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>Making photos and images: call the Artist.</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p><b>Free:</b> chat, files, web search, Artifacts, connectors, skills, up to 5 Projects. <b>Paid only:</b> Chrome extension, Research, Docs and Slides, Microsoft 365 add-ins.</p>
+</div>
+</div>
+<div class="box "><header><h4>Your first screen</h4></header>
+<ol class="st"><li><span>Type or speak your request in the box.</span></li><li><span><b>Project</b> picks the folder, so it knows your context.</span></li><li><span>The <b>+</b> adds files, skills, connectors and research.</span></li></ol>
+</div>
+<div class="g g2 "><div class="box "><p class="k">Ask · a quick answer</p>
+<p><em>“Rewrite this email to sound firmer.”</em><br>Seconds. You read, you use it.</p>
+</div>
+<div class="box strong"><p class="k">Hand over · a whole task</p>
+<p><em>“Read these 3 branch reports and give me a 5-slide summary and a one-page note.”</em><br>It plans the steps and keeps working, even if you close the laptop.</p>
+</div>
+</div>
+<h3>Folder, recipe, key, hands</h3>
+<div class="g g4 "><div class="box "><p class="k">Project</p>
+<h4>The folder</h4><p>Context for one topic.</p>
+</div>
+<div class="box "><p class="k">Skill</p>
+<h4>The recipe</h4><p>Your method, used anywhere.</p>
+</div>
+<div class="box "><p class="k">Connector</p>
+<h4>The key</h4><p>Access to your apps. Only connect what Orange IT approves.</p>
+</div>
+<div class="box "><p class="k">Chrome extension</p>
+<h4>The hands</h4><p>Acts on websites for you.</p>
+</div>
+</div>
+<h3>Everyday Claude</h3>
+<div class="g g2 "><div class="box "><h4>Long files</h4><p>Upload a 30-page report: summary, action table, questions.</p>
+</div>
+<div class="box "><h4>Excel analysis</h4><p>Upload a KPI sheet: explain it, find the best and worst weeks, chart it, get a new file back.</p>
+</div>
+<div class="box "><h4>Artifacts</h4><p>Build something usable: a checklist, a quiz, a dashboard.</p>
+</div>
+<div class="box "><h4>Docs and Slides</h4><p>A real document or deck. Paid, beta.</p>
+</div>
+</div>
+<p class="foot">Plans checked on claude.com, November 2026. Features change often. Use a personal account for today’s exercises unless Orange IT has approved Claude for work accounts.</p>
+</section>
+<section class="page " id="p19" aria-label="Page 19">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Nerd · your turn <i>19</i></b></div>
+<div class="who"><img src="img/nerd.jpg" alt="" loading="lazy"><div><h2>The Nerd: your turn</h2>
+</div>
+</div>
+<div class="box "><header><i>1</i><h4>Try both: ask, then hand over</h4><span class=tag>8 min</span></header>
+<ol class="st"><li><span><b>Ask:</b> paste the late-delivery email from the demo kit with the first prompt.</span></li><li><span><b>Hand over:</b> upload the 3 shift reports and paste the second prompt.</span></li><li><span><b>Compare:</b> which one saved you more time? Which needed more checking?</span></li></ol>
+<figure class="prompt"><figcaption>Ask</figcaption><blockquote>Rewrite this to sound firmer but polite.</blockquote></figure>
+<figure class="prompt"><figcaption>Hand over</figcaption><blockquote>Read these 3 shift reports. Give me a one-page summary for my manager and a table of the 5 most important actions: issue, action, owner, deadline. Tell me which report each point came from.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Every action points to a real line in a report. Nothing invented.</p>
+<label class="ar "><span>My comparison</span><textarea name="p19-compare" dir="auto" rows="2"></textarea></label>
+</div>
+<div class="box "><header><i>2</i><h4>Build your branch project</h4><span class=tag>10 min</span></header>
+<ol class="st"><li><span>Create the project “Retail Branch Assistant”.</span></li><li><span>Paste the standing instructions below into the project.</span></li><li><span>Upload two files from the demo kit: the offer sheet and the returns procedure.</span></li><li><span>Ask the prompt. Then open a <b>new</b> chat in the project and ask about returns, without explaining anything.</span></li></ol>
+<figure class="prompt"><figcaption>Standing instructions</figcaption><blockquote>I manage a 12-person retail branch in Cairo. Always answer briefly, in a friendly tone, and offer an Arabic version if I ask. Use the files in this project before anything else.</blockquote></figure>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>A customer wants a prepaid bundle with at least 10 GB a month for under 150 EGP. Which of our bundles fits best, and what should my agent say? Use only our offer sheet.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> The second chat already knows your branch and files. If it answers from the internet instead of your sheet, say so and ask again.</p>
+</div>
+<div class="box "><header><i>3</i><h4>Let it read your inbox · optional</h4><span class=tag>8 min</span></header>
+<ol class="st"><li><span>Use a <b>personal</b> Gmail or Google Drive, never work email.</span></li><li><span>Settings → Customize → Connectors → Discover → Connect.</span></li><li><span>Paste the prompt. Claude drafts; nothing is sent.</span></li><li><span>Disconnect if you like: same page, same button.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Find the 3 most recent emails in my inbox that still need a reply. For each one, tell me who it’s from and what they want, and draft a short reply. Don’t send anything.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Claude shows drafts only. You read, edit and decide what to send.</p>
+</div>
+</section>
+<section class="page " id="p20" aria-label="Page 20">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Nerd · your turn <i>20</i></b></div>
+
+<div class="box "><header><i>4</i><h4>Teach it your handover note (a skill)</h4><span class=tag>10 min</span></header>
+<ol class="st"><li><span>Settings → Customize → Skills → Add → Create a skill.</span></li><li><span>Name it “Shift handover note”. Description: use when I paste shift notes.</span></li><li><span>Paste the method below, or write your own.</span></li><li><span>Test it in a new chat: paste the messy notes from the demo kit and just say “Handover note, please.”</span></li></ol>
+<figure class="prompt"><figcaption>Copy this method</figcaption><blockquote>Start with a one-line status: green, amber or red. Then three headings: open issues, customers to call back, stock problems. Bullets only, maximum 12 words each. End with the one thing the next shift must do first.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> It used your format without being told. If not, make the description clearer and test again.</p>
+<label class="ar "><span>A report I rewrite every week that deserves a skill</span><textarea name="p20-skill" dir="auto" rows="2"></textarea></label>
+</div>
+<div class="box "><header><i>5</i><h4>Write the job for its hands (Chrome) · optional</h4><span class=tag>8 min</span></header>
+<ol class="st"><li><span>In pairs, pick one web chore you repeat every week.</span></li><li><span>Write the instruction: which site, what to collect or fill in, and in what format.</span></li><li><span>Add a stop rule: “Ask me before you submit or buy anything.”</span></li><li><span>The trainer runs one live. The room picks the best one.</span></li></ol>
+<figure class="prompt"><figcaption>Example instruction</figcaption><blockquote>Open the prepaid bundle pages of the three other mobile operators in Egypt. Put every bundle under 200 EGP in one table: operator, name, price, data, validity, link. Don’t log in or submit anything.</blockquote></figure>
+<label class="ar red"><span>My instruction</span><textarea name="p20-instruction" dir="auto" rows="4"></textarea></label>
+<p class="ck"><b>✓ Check</b> A good instruction names the sites, the exact output and the stop rule.</p>
+</div>
+</section>
+<section class="page " id="p21" aria-label="Page 21">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Nerd · your turn <i>21</i></b></div>
+
+<div class="box "><header><i>6</i><h4>Try the Nerd: complaints report</h4><span class=tag>10 min</span></header>
+<ol class="st"><li><span>Open the sample complaints report from the demo kit and paste the prompt. Notice the CLEAR parts.</span></li><li><span>Ask one follow-up.</span></li><li><span>Check one number: is it really in the report?</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>I’m a Care team leader. Summarise this complaints report for my director in 5 bullets, then give me a one-page action plan as a table: issue, action, owner, deadline. Flag anything you’re not sure about.</blockquote></figure>
+<figure class="prompt"><figcaption>Follow-up</figcaption><blockquote>Turn the actions into a checklist I can print.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Pick one number. Is it really in the report?</p>
+<label class="ar "><span>What I had to correct</span><textarea name="p21-fix" dir="auto" rows="2"></textarea></label>
+</div>
+<div class="box "><header><i>7</i><h4>Your sheet, explained (Excel)</h4><span class=tag>Try it now</span></header>
+<p>Upload the demo-kit file “KPI sheet”.</p>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>This is my branch’s weekly KPI sheet. Which week was worst and why? Draw a chart of wait time against complaints. Then give me the file back with a new column that flags any week under 95% of target.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> One number Claude gives against the sheet, e.g. W42 at 90.5% of target.</p>
+</div>
+<label class="ar red"><span>My notes</span><textarea name="p21-notes" dir="auto" rows="4"></textarea></label>
+</section>
+<section class="page " id="p22" aria-label="Page 22">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Artist <i>22</i></b></div>
+<div class="who"><img src="img/artist.jpg" alt="" loading="lazy"><div><p class="k">Meet the star · ChatGPT</p>
+<h2>The Artist</h2>
+</div>
+<a class="site" href="https://chatgpt.com" target="_blank" rel="noopener">Open chatgpt.com</a></div>
+<div class="g g3 "><div class="box "><p class="k">Great at</p>
+<p>Images and posters · Canva designs · quick everyday questions · talking by voice.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>Long, careful documents: call the Nerd.</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p><b>Free:</b> unlimited text chat, a few images a day, web search, projects, Canva plugin. <b>Paid (Go, Plus):</b> many more images and uploads, plus plugin skills.</p>
+</div>
+</div>
+<div class="box "><header><h4>Your first screen</h4></header>
+<ol class="st"><li><span>Type, or press the blue button to <b>talk</b>.</span></li><li><span><b>Think</b> for harder questions; it answers slower and more carefully.</span></li><li><span>The <b>+</b> adds files, images, web search and projects.</span></li></ol>
+</div>
+<div class="g g2 "><div class="box "><header><h4>A good image brief</h4></header>
+<dl class="kv"><dt>Subject</dt><dd>who or what is in it.</dd><dt>Setting and mood</dt><dd>where, what light, what feeling.</dd><dt>Style</dt><dd>photo, flat illustration, poster.</dd><dt>Format</dt><dd>square, A4, phone story; space for text.</dd></dl>
+<p class="small">AI images still misspell, especially Arabic. Put text on in Canva instead. Never use real customers’ or colleagues’ photos.</p>
+</div>
+<div class="box "><header><h4>Canva in four steps</h4></header>
+<ol class="st"><li><span>Open <b>Plugins</b>, search Canva, click +.</span></li><li><span><b>Connect</b> and sign in to Canva. A free account works.</span></li><li><span>In any chat: + → Canva, then ask.</span></li><li><span>Pick a design, then <b>Open in Canva</b> to change any word, colour or photo.</span></li></ol>
+</div>
+</div>
+<div class="g g2 "><div class="box "><p class="k">Projects · free</p>
+<p>A folder that remembers. Sidebar, Projects +: name it, add instructions and files.</p>
+</div>
+<div class="box "><p class="k">Plugins · replacing GPTs</p>
+<p>Canva, Gmail, Drive and more. Custom GPTs retire on 11 December 2026. For a helper you reuse, start a project.</p>
+</div>
+</div>
+<div class="box "><header><h4>It reads your files too</h4></header>
+<p>Upload a sheet, PDF or photo with <b>+</b>. It suggests Analyze, Clean, Find anomalies. It reads a photo of a paper form into a table.</p>
+<figure class="prompt"><figcaption>Try it now · same sheet as the Nerd</figcaption><blockquote>Here is my branch’s weekly KPI sheet. Which week was worst and why? Show it as a chart, and tell me exactly which numbers you used.</blockquote></figure>
+</div>
+<p class="foot">Seen on a free account, November 2026. Image and upload limits change often. Use a personal account for today’s exercises unless Orange IT has approved ChatGPT for work accounts.</p>
+</section>
+<section class="page " id="p23" aria-label="Page 23">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Artist · your turn <i>23</i></b></div>
+<div class="who"><img src="img/artist.jpg" alt="" loading="lazy"><div><h2>The Artist: your turn</h2>
+</div>
+</div>
+<div class="box "><header><i>1</i><h4>Make a picture for your team</h4><span class=tag>8 min</span></header>
+<ol class="st"><li><span>Pick a moment: a team win, a new offer, or a reminder for the morning briefing.</span></li><li><span>Write a 4-part brief: subject, setting and mood, style, format.</span></li><li><span>Make it, then fix it once in words.</span></li><li><span>Share at your table. Free accounts have few images: one person per table can make it.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Create a bright, friendly flat illustration of a small retail team celebrating reaching their monthly target, confetti and a big trophy, Orange-style black and orange colours, square format, empty space at the top for a headline. No text in the image.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> The image has no strange words or extra fingers, and leaves room for your headline.</p>
+<label class="ar "><span>My image brief</span><textarea name="p23-brief" dir="auto" rows="2"></textarea></label>
+</div>
+<div class="box "><header><i>2</i><h4>Make the Family Share poster (Canva)</h4><span class=tag>10 min</span></header>
+<ol class="st"><li><span>Connect Canva with a personal Canva account (<a href="#p22">page 22</a>).</span></li><li><span>In a new chat: + → Canva, then paste the prompt.</span></li><li><span>Choose the best design and open it in Canva.</span></li><li><span>Change the price to 399 EGP yourself, as if the offer changed.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Make an A4 poster for my branch team about the new Family Share offer: 40 GB shared by up to 4 lines, 390 EGP a month. Orange and black, friendly, big headline. Add one line: Ask me how to set it up in 2 minutes.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Every fact on the poster matches the offer sheet in the demo kit. Spelling is right.</p>
+</div>
+<div class="box "><header><i>3</i><h4>Build a project for team messages</h4><span class=tag>8 min</span></header>
+<ol class="st"><li><span>Start a new project: “Team messages”.</span></li><li><span>Add instructions: who your team is, your tone, and to always give Arabic and English.</span></li><li><span>Ask for this week’s message with the prompt.</span></li><li><span>Ask again in a new chat in the project: it already knows your team and tone.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Write a short WhatsApp message to my 12-person team: we reached 104% of our customer target last week, thank them, and remind them the Family Share briefing is on Thursday at 9:00. Warm, no more than 60 words. Arabic first, then English.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> The Arabic sounds natural, not translated. If not, say what to fix and add it to the instructions.</p>
+<label class="ar "><span>My project instructions</span><textarea name="p23-project" dir="auto" rows="2"></textarea></label>
+</div>
+<div class="box "><header><i>4</i><h4>Run your slices in both</h4><span class=tag>12 min</span></header>
+<ol class="st"><li><span>Take out your Slice-it sheet (<a href="#p17">page 17</a>) and pick one <i class="d f" role="img" aria-label="AI does it"></i> slice per table.</span></li><li><span>Write it as a CLEAR prompt and paste exactly the same text into Claude and ChatGPT.</span></li><li><span>Vote: which answer would you actually use? Why?</span></li></ol>
+<div class="cmp"><span></span><b>The Nerd</b><b>The Artist</b><span>What it did better</span><textarea name="p23-nerd-1" dir="auto" rows="1" aria-label="The Nerd: What it did better"></textarea><textarea name="p23-artist-1" dir="auto" rows="1" aria-label="The Artist: What it did better"></textarea><span>What I had to fix</span><textarea name="p23-nerd-2" dir="auto" rows="1" aria-label="The Nerd: What I had to fix"></textarea><textarea name="p23-artist-2" dir="auto" rows="1" aria-label="The Artist: What I had to fix"></textarea><span>I would use it?</span><textarea name="p23-nerd-3" dir="auto" rows="1" aria-label="The Nerd: I would use it?"></textarea><textarea name="p23-artist-3" dir="auto" rows="1" aria-label="The Artist: I would use it?"></textarea></div>
+<p class="ck"><b>✓ Check</b> You can name one thing each tool did better. That is your rule for who to call next time.</p>
+<p class="small">Fake data only. If your slice needs real data, rewrite it with made-up numbers first.</p>
+</div>
+</section>
+<section class="page " id="p24" aria-label="Page 24">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Your top needs <i>24</i></b></div>
+<div class="ttl"><div><p class="k">Your top needs</p>
+<h2>Six needs, six recipes</h2>
+</div>
+<span class=tag>Keep these</span></div>
+<p class="lead">Every recipe is the same: <b>right tool, clear prompt, your check.</b></p>
+<div class="box redh"><header><i>1</i><h4>Summarise a long report</h4><span class=tag>51 of you asked <em>The Nerd</em></span></header>
+<ol class="st"><li><span>Click <b>+</b> and upload the report (demo kit: “Complaints report”).</span></li><li><span>Paste the prompt. Say <b>who</b> the summary is for.</span></li><li><span>Ask a follow-up: “What would my director ask next?”</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Read the attached report. Give me: a 5-bullet summary for my director, the 3 numbers that matter most, and 2 questions I should ask the care team. For every number, tell me which section it comes from.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Find each number in the report yourself. If one isn’t there, don’t use it.</p>
+</div>
+<div class="box redh"><header><i>2</i><h4>From notes to slides</h4><span class=tag>46 of you asked <em>The Nerd + The Designer</em></span></header>
+<ol class="st"><li><span>The <b>Nerd</b> turns your notes into an outline: one message per slide.</span></li><li><span>Paste the outline into the <b>Designer</b> (Gamma, or Canva through ChatGPT).</span></li><li><span>Pick a look, fix the details, export.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Turn my notes into an 8-slide outline for a 10-minute update to my director about our new queue process. Each slide title must be one full-sentence message. Maximum 3 bullets per slide, and suggest one simple visual per slide. My notes: …</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Read only the titles, in order. Do they tell the whole story? If not, fix the outline before designing.</p>
+</div>
+</section>
+<section class="page " id="p25" aria-label="Page 25">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Your top needs <i>25</i></b></div>
+
+<div class="box redh"><header><i>3</i><h4>Write the email you’d sign</h4><span class=tag>40 of you asked <em>The Nerd + The Artist</em></span></header>
+<ol class="st"><li><span>Paste the draft, or bullet points of what you want to say (demo kit: “Late delivery email”).</span></li><li><span>Say the <b>tone</b>, the <b>length</b> and the <b>ask</b>.</span></li><li><span>Ask for two versions and pick one.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Rewrite this email to the warehouse: firm but polite, one clear request with a deadline of Thursday 12:00, under 100 words. Give me two versions: English and Arabic. Here is my draft: …</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Would you sign it? Check every name, date and promise. Never paste customer data.</p>
+</div>
+<div class="box redh"><header><i>4</i><h4>More ideas, then better ones</h4><span class=tag>39 of you asked <em>The Nerd + The Artist</em></span></header>
+<ol class="st"><li><span>Describe the problem with the <b>numbers</b>.</span></li><li><span>Ask for <b>many</b> ideas, from free to costly.</span></li><li><span>Ask it to <b>challenge</b> its own best three. Then decide with your team.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>My branch has long queues on Sunday mornings: average wait 11 minutes, target 8. Act as an experienced retail operations coach. Give me 10 different ideas, from free to costly. Then pick the 3 best for a 12-person team and tell me what could go wrong with each.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> AI proposes, your team decides. Take the top 3 to your next team meeting.</p>
+</div>
+</section>
+<section class="page " id="p26" aria-label="Page 26">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Your top needs <i>26</i></b></div>
+
+<div class="box redh"><header><i>5</i><h4>Notes into actions</h4><span class=tag>37 of you asked <em>The Secretary + The Nerd</em></span></header>
+<ol class="st"><li><span>Online meeting? The <b>Secretary</b> (Otter, Fireflies, or Copilot in Teams if Orange has the licence) can take notes, if IT allows.</span></li><li><span>In the room? Type rough notes, or take a photo of the whiteboard.</span></li><li><span>Give them to the <b>Nerd</b> with the prompt (demo kit: “Messy shift notes”).</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Here are my rough notes from today’s team meeting. Turn them into: decisions made, an action table (action, owner, deadline), and open questions. Don’t add anything that isn’t in the notes; mark anything unclear with [?].</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Every action has an owner and a deadline. Fix each [?] before you send it.</p>
+</div>
+<div class="box redh"><header><i>6</i><h4>Your KPIs as a dashboard</h4><span class=tag>36 of you asked <em>The Nerd</em></span></header>
+<ol class="st"><li><span>Upload the KPI sheet (demo kit: “KPI sheet”).</span></li><li><span>Ask for a dashboard: Claude builds a page you can click through.</span></li><li><span>Ask what to <b>prioritise</b>, and why, using the numbers.</span></li></ol>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Using the attached KPI sheet, build a one-page interactive dashboard: cards for this week vs the 8-week average, a trend chart for each KPI, and a red flag on any week below 95% of target. Then suggest my top 2 priorities and explain why, using the numbers.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Check one number on the dashboard against the sheet, e.g. W45 customers served: 1,190.</p>
+</div>
+</section>
+<section class="page " id="p27" aria-label="Page 27">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Your top needs <i>27</i></b></div>
+<div class="ttl"><div><p class="k">Your top needs</p>
+<h2>Your turn: pick two recipes</h2>
+</div>
+<span class=tag>On your own · 15 min</span></div>
+<div class="box strong"><ol class="st"><li><span>Pick the two you need most. Your table can split the six.</span></li><li><span>Run each one: copy the prompt, use the demo-kit file.</span></li><li><span>Do the check. What did you have to fix?</span></li><li><span>Make it yours: rewrite one prompt for a real task you have next week.</span></li></ol>
+<div class="two2"><span>Recipe</span><span>What I had to fix</span><input type="text" name="p27-recipe-1" dir="auto" aria-label="Recipe 1"><textarea name="p27-fix-1" dir="auto" rows="1" aria-label="What I had to fix, recipe 1"></textarea><input type="text" name="p27-recipe-2" dir="auto" aria-label="Recipe 2"><textarea name="p27-fix-2" dir="auto" rows="1" aria-label="What I had to fix, recipe 2"></textarea></div>
+</div>
+<div class="box copyfield"><label class="ar "><span><b>Make it yours</b> Rewrite one prompt for a real task you have next week.</span><textarea name="p27-mine" dir="auto" rows="4"></textarea></label>
+</div>
+<h3>What’s possible: tasks you wrote in</h3>
+<div class="box "><table class="pos"><thead><tr><th>What you wrote</th><th>How AI can help</th><th>Watch out</th></tr></thead><tbody><tr><td><b>“I register 100+ memos a week in Excel.”</b></td><td>Photograph each memo; the Nerd or the Artist reads them into table rows to paste in.</td><td>Spot-check names and amounts.</td></tr><tr><td><b>“We watch 500+ items for abnormal changes.”</b></td><td>The Nerd writes the Excel formulas that flag any change beyond your limit vs the weekly and monthly trend.</td><td>AI builds the check once; Excel runs it daily.</td></tr><tr><td><b>“Complaints on a map of our network sites.”</b></td><td>The Nerd builds a map page from an export, with colours for problem sites.</td><td>Pilot with fake data first; real data needs IT approval.</td></tr><tr><td><b>“A chatbot for network upgrades and new sites.”</b></td><td>Start with a Project loaded with approved documents.</td><td>A real company bot is an IT project, not a weekend job.</td></tr></tbody></table>
+</div>
+<p class="small">Anything using real company data needs IT approval first.</p>
+<label class="ar red"><span>My notes</span><textarea name="p27-notes" dir="auto" rows="3"></textarea></label>
+</section>
+<section class="page " id="p28" aria-label="Page 28">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Supporting cast <i>28</i></b></div>
+<div class="who"><img src="img/librarian.jpg" alt="" loading="lazy"><div><p class="k">Supporting cast · Gemini Notebook (was NotebookLM)</p>
+<h2>The Librarian</h2>
+</div>
+<a class="site" href="https://notebook.google.com" target="_blank" rel="noopener">Open notebook.google.com</a></div>
+<div class="g g3 "><div class="box "><p class="k">Call it when</p>
+<p>You need answers <b>only from your own files</b>, and you want to see the exact sentence each answer came from.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>News or anything outside your files: call the Journalist.</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p>Yes, with a Google account. Paid Google plans raise the limits.</p>
+</div>
+</div>
+<div class="box "><header><h4>Open it and look around</h4></header>
+<div class="g g3 "><p class="lk"><i>1</i><span><b>Sources</b> (left): the files it is allowed to read.</span></p>
+<p class="lk"><i>2</i><span><b>Chat</b> (middle): ask, and every answer comes with numbers.</span></p>
+<p class="lk"><i>3</i><span><b>Studio</b> (right): turns your files into audio, slides, maps and quizzes.</span></p>
+</div>
+</div>
+<h3>What it does</h3>
+<div class="g g3 "><div class="box "><p class="k">Function 1</p>
+<h4>Sources</h4><p>+ Add sources: a file, a link, Drive or text. It writes a short summary straight away.</p>
+</div>
+<div class="box "><p class="k">Function 2</p>
+<h4>Chat</h4><p>Point at a number: you see the exact sentence it used. No number? Then it is not from your files.</p>
+</div>
+<div class="box "><p class="k">Function 3</p>
+<h4>Studio</h4><p>Audio, video, slides, mind map, reports, flashcards, quiz, infographic, data table. Arabic included.</p>
+</div>
+</div>
+<div class="box strong"><header><h4>Station · Ask the procedure</h4><span class=tag>5 min</span></header>
+<ol class="st"><li><span>Open <b>notebook.google.com</b> → Create notebook.</span></li><li><span>Add the demo-kit <b>Returns procedure</b> and <b>Offer sheet</b>.</span></li><li><span>Ask the question below.</span></li><li><span>Point at the number: does it lead to the right section?</span></li></ol>
+<figure class="prompt"><figcaption>Ask this</figcaption><blockquote>Up to what amount can a cash refund be made without the branch manager?</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Expected: <b>5,000 EGP</b>, linked to Section 2. Then try one Studio button.</p>
+</div>
+<div class="when"><label class="ln "><span><b>I would call the Librarian when</b></span><input type="text" name="p28-when" dir="auto"></label>
+</div>
+<p class="foot">Google renamed NotebookLM to Gemini Notebook in 2026. The old address still opens it. Seen November 2026.</p>
+</section>
+<section class="page " id="p29" aria-label="Page 29">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Supporting cast <i>29</i></b></div>
+<div class="who"><img src="img/journalist.jpg" alt="" loading="lazy"><div><p class="k">Supporting cast · Perplexity</p>
+<h2>The Journalist</h2>
+</div>
+<a class="site" href="https://www.perplexity.ai" target="_blank" rel="noopener">Open perplexity.ai</a></div>
+<div class="g g3 "><div class="box "><p class="k">Call it when</p>
+<p>You need <b>what is new on the internet</b>: competitors, prices, news, trends, with a link for every claim.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>Your own files (the Librarian) or long, careful writing (the Nerd).</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p>Yes. Deeper “Pro” searches are limited on the free plan; the limits change often.</p>
+</div>
+</div>
+<div class="box "><header><h4>Open it and look around</h4></header>
+<div class="g g3 "><p class="lk"><i>1</i><span>Ask a <b>full question</b>, the way you would brief a journalist.</span></p>
+<p class="lk"><i>2</i><span><b>Search</b>: a quick answer with sources. Start here.</span></p>
+<p class="lk"><i>3</i><span><b>Computer</b>: works through a bigger task step by step.</span></p>
+</div>
+</div>
+<h3>What it does</h3>
+<div class="g g2 "><div class="box "><p class="k">Function 1</p>
+<h4>Search</h4><p>The grey chips are sources: every claim has one. It should say honestly what it could not confirm.</p>
+</div>
+<div class="box "><p class="k">Function 2</p>
+<h4>Sources and Links</h4><p>The Links tab shows every web address. Official site first: a blog or forum is a lead, not a fact.</p>
+</div>
+</div>
+<div class="box wash"><header><h4>Ask yourself</h4></header>
+<div class="g g3 "><p>Is it the official site?</p>
+<p>Is it recent?</p>
+<p>Does the page really say that?</p>
+</div>
+</div>
+<div class="box strong"><header><h4>Station · Check the market</h4><span class=tag>5 min</span></header>
+<ol class="st"><li><span>Open <b>perplexity.ai</b> and keep <b>Search</b> selected.</span></li><li><span>Paste the question below.</span></li><li><span>Open the <b>Links</b> tab.</span></li><li><span>Open two sources: who wrote them, and when?</span></li></ol>
+<figure class="prompt"><figcaption>Ask this</figcaption><blockquote>What new prepaid mobile offers did operators in Egypt launch this month? Give the date and source for each.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Every offer has a date and an official source. If not, mark it “not confirmed”.</p>
+</div>
+<div class="when"><label class="ln "><span><b>I would call the Journalist when</b></span><input type="text" name="p29-when" dir="auto"></label>
+</div>
+</section>
+<section class="page " id="p30" aria-label="Page 30">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Supporting cast <i>30</i></b></div>
+<div class="who"><img src="img/designer.jpg" alt="" loading="lazy"><div><p class="k">Supporting cast · Gamma (and Canva)</p>
+<h2>The Designer</h2>
+</div>
+<a class="site" href="https://gamma.app" target="_blank" rel="noopener">Open gamma.app</a></div>
+<div class="g g3 "><div class="box "><p class="k">Call it when</p>
+<p>You have the words and need <b>slides, a document or a one-page site</b> that look professional, fast.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>Getting the facts right: write and check the content first with the Nerd.</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p>Yes. A new account started with <b>400 credits</b>; AI images cost 2 credits each.</p>
+</div>
+</div>
+<div class="box "><header><h4>Open it and look around</h4></header>
+<div class="g g3 "><p class="lk"><i>1</i><span><b>Generate</b>: from a one-line idea.</span></p>
+<p class="lk"><i>2</i><span><b>Paste in text</b>: from your own outline. Use this one.</span></p>
+<p class="lk"><i>3</i><span><b>Template · Import</b>: start from a design or an old file.</span></p>
+</div>
+</div>
+<h3>What it does</h3>
+<div class="g g3 "><div class="box "><p class="k">Function 1</p>
+<h4>Outline to slides</h4><p>Paste your outline. One card = one slide. Pick a theme, Generate.</p>
+</div>
+<div class="box "><p class="k">Function 2</p>
+<h4>Edit</h4><p>Click any text and type, or ask the Agent: “make slide 5 a table”. Check every number.</p>
+</div>
+<div class="box "><p class="k">Function 3</p>
+<h4>Share and export</h4><p>⋯ → Export: PDF, PowerPoint, Google Slides, or a share link.</p>
+</div>
+</div>
+<div class="box strong"><header><h4>Station · Build a deck in five minutes</h4><span class=tag>5 min</span></header>
+<ol class="st"><li><span>Open <b>gamma.app</b> → Create with AI → Paste in text.</span></li><li><span>Paste the 8-slide outline from <b>Recipe 2</b> (<a href="#p24">page 24</a>).</span></li><li><span>Check the cards, pick a theme, <b>Generate</b>.</span></li><li><span>Ask the Agent for one change, then export a PDF.</span></li></ol>
+<figure class="prompt"><figcaption>Ask the Agent</figcaption><blockquote>Make the titles shorter and turn the slide with the most text into a table.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> Every number on the slides matches your outline.</p>
+</div>
+<div class="when"><label class="ln "><span><b>I would call the Designer when</b></span><input type="text" name="p30-when" dir="auto"></label>
+</div>
+<p class="foot">Free account, November 2026: all four exports were offered. Hiding the “Made with Gamma” badge needs a paid plan. For posters and social posts, use Canva through the Artist.</p>
+</section>
+<section class="page " id="p31" aria-label="Page 31">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Supporting cast <i>31</i></b></div>
+<div class="who"><img src="img/secretary.jpg" alt="" loading="lazy"><div><p class="k">Supporting cast · Otter (or Fireflies)</p>
+<h2>The Secretary</h2>
+</div>
+<a class="site" href="https://otter.ai" target="_blank" rel="noopener">Open otter.ai</a></div>
+<div class="g g3 "><div class="box "><p class="k">Call it when</p>
+<p>A meeting needs <b>notes, decisions and action items</b>, and nobody wants to write them.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>Meetings with customers, or anyone who has not agreed to be recorded.</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p>Yes. Otter’s free plan showed <b>300 minutes a month</b>. Fireflies has a free plan too.</p>
+</div>
+</div>
+<div class="box "><header><h4>Open it and look around</h4></header>
+<div class="g g3 "><p class="lk"><i>1</i><span><b>Record</b>: a meeting in the room, from laptop or phone.</span></p>
+<p class="lk"><i>2</i><span><b>Import</b>: upload a recording you already have.</span></p>
+<p class="lk"><i>3</i><span><b>Notetaker</b>: link your calendar and it joins online calls.</span></p>
+</div>
+</div>
+<h3>After the meeting</h3>
+<div class="g g3 "><div class="box "><h4>Overview</h4><p>The meeting in one paragraph.</p>
+</div>
+<div class="box "><h4>Action items</h4><p>Tick boxes; assign each one to a person.</p>
+</div>
+<div class="box "><h4>Transcript</h4><p>Every word, with who said it. Copy the summary into an email.</p>
+</div>
+</div>
+<p>Read it before you send it: names, numbers and promises. <a href="https://www.youtube.com/watch?v=SyqipCxv0EY&amp;t=90s" target="_blank" rel="noopener">Watch the demo from 1:30</a> (Elegant Themes on YouTube).</p>
+<div class="dark"><p class="k">Before you press Record</p>
+<div class="g g3 "><div><h4>1 · Tell everyone, and get their OK</h4><p>Before you press Record. Every time.</p>
+</div>
+<div><h4>2 · Never record customers</h4><p>Not at the counter, not on the phone.</p>
+</div>
+<div><h4>3 · Ask IT before linking a work calendar</h4><p>The Notetaker then joins your calls on its own.</p>
+</div>
+</div>
+</div>
+<div class="box strong"><header><h4>Station · Record a two-minute meeting</h4><span class=tag>5 min</span></header>
+<ol class="st"><li><span>Agree as a table: <b>everyone is OK</b> to be recorded.</span></li><li><span>Press <b>Record</b> and role-play a 2-minute shift handover.</span></li><li><span>Stop, wait a moment, open the summary.</span></li><li><span>Fix one action item: right person, right date.</span></li></ol>
+<figure class="prompt"><figcaption>Role-play</figcaption><blockquote>Night shift hands over to morning shift: one late delivery, a broken card machine, and a customer to call back before 11.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> The summary has three action items, each with an owner.</p>
+</div>
+<div class="when"><label class="ln "><span><b>I would call the Secretary when</b></span><input type="text" name="p31-when" dir="auto"></label>
+</div>
+</section>
+<section class="page " id="p32" aria-label="Page 32">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Supporting cast <i>32</i></b></div>
+<div class="who"><img src="img/office.jpg" alt="" loading="lazy"><div><p class="k">Supporting cast · Microsoft Copilot</p>
+<h2>The Office Colleague</h2>
+</div>
+<a class="site" href="https://copilot.cloud.microsoft" target="_blank" rel="noopener">Open copilot.cloud.microsoft</a></div>
+<div class="g g3 "><div class="box "><p class="k">Call it when</p>
+<p>You live in <b>Outlook, Word, Excel and Teams</b> and want help where you already work, with your company account.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>Anything, until IT confirms what Orange has switched on.</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p>Copilot Chat comes with most Microsoft 365 work accounts. Copilot <b>inside</b> the apps needs a paid licence.</p>
+</div>
+</div>
+<div class="g g2 "><div class="box strong"><p class="k">Work · use this</p>
+<ol class="st"><li><span>Open copilot.cloud.microsoft.</span></li><li><span>Sign in with your Orange email.</span></li><li><span>Look for the <b>shield</b>: company protection is on.</span></li></ol>
+</div>
+<div class="box "><p class="k g">Personal · copilot.com</p>
+<p>Personal Copilot is fine at home, but <b>not for work files</b>.</p>
+</div>
+</div>
+<h3>Where it helps</h3>
+<div class="g g5 "><div class="box "><p class="k">Free with a work account</p>
+<h4>Copilot Chat</h4><p>Upload a file or paste text and ask.</p>
+</div>
+<div class="box "><p class="k">Paid licence</p>
+<h4>Outlook</h4><p>Summarise a long thread. Draft a reply.</p>
+</div>
+<div class="box "><p class="k">Paid licence</p>
+<h4>Word</h4><p>Draft from your notes. Summarise a document.</p>
+</div>
+<div class="box "><p class="k">Paid licence</p>
+<h4>Excel</h4><p>Explain a sheet. Suggest formulas and charts.</p>
+</div>
+<div class="box "><p class="k">Paid licence</p>
+<h4>Teams</h4><p>Recap a meeting you missed, with action items.</p>
+</div>
+</div>
+<div class="box strong"><header><h4>Station · Try it with your work account · optional</h4><span class=tag>5 min</span></header>
+<ol class="st"><li><span>Open <b>copilot.cloud.microsoft</b> and sign in with your Orange email.</span></li><li><span>Check for the <b>shield</b>.</span></li><li><span>Upload the demo-kit <b>complaints report</b>.</span></li><li><span>Ask the question below.</span></li></ol>
+<figure class="prompt"><figcaption>Ask this</figcaption><blockquote>Give me the 3 key points from this report and one action for a branch manager.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> No Copilot on your account? Watch the trainer’s demo instead.</p>
+</div>
+<div class="when"><label class="ln "><span><b>I would call the Office Colleague when</b></span><input type="text" name="p32-when" dir="auto"></label>
+</div>
+</section>
+<section class="page " id="p33" aria-label="Page 33">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Supporting cast <i>33</i></b></div>
+<div class="who"><img src="img/scout.jpg" alt="" loading="lazy"><div><p class="k">Supporting cast · Apollo</p>
+<h2>The Scout</h2>
+</div>
+<a class="site" href="https://www.apollo.io" target="_blank" rel="noopener">Open apollo.io</a></div>
+<div class="g g3 "><div class="box "><p class="k">Call it when</p>
+<p>You sell to <b>companies</b> and need to find the right company, and <b>the right person</b> inside it.</p>
+</div>
+<div class="box "><p class="k g">Not the one for</p>
+<p>Anyone’s private details, or Orange customer data. Ask IT and Legal before using it for real work.</p>
+</div>
+<div class="box "><p class="k g">Free plan</p>
+<p>Yes: <b>900 credits a year</b>. A work email costs 1 credit, a phone number 8.</p>
+</div>
+</div>
+<div class="box "><header><h4>Open it and look around</h4></header>
+<div class="g g3 "><p class="lk"><i>1</i><span><b>Find</b>: search companies and people by industry, size, city, job title.</span></p>
+<p class="lk"><i>2</i><span><b>Reveal</b>: verified work email or phone, using credits.</span></p>
+<p class="lk"><i>3</i><span><b>Reach out</b>: draft and send emails from Apollo.</span></p>
+</div>
+</div>
+<h3>Team play: the Scout finds, the team writes</h3>
+<div class="g g4 "><div class="box "><h4>The Scout</h4><p>Finds 5 target companies and the right role in each.</p>
+</div>
+<div class="box "><h4>The Journalist</h4><p>Checks the latest news on each company, with sources.</p>
+</div>
+<div class="box "><h4>The Nerd</h4><p>Writes a short, personal first email for each.</p>
+</div>
+<div class="box "><h4>You</h4><p>Read it, fix it, decide who to contact.</p>
+</div>
+</div>
+<div class="dark"><p class="k">Three rules before you scout</p>
+<div class="g g3 "><div><h4>1 · Contact details are personal data</h4><p>Use them only for a real business reason, and follow Orange’s privacy rules.</p>
+</div>
+<div><h4>2 · Never upload Orange customer lists</h4><p>No exports from Orange systems into Apollo, ever.</p>
+</div>
+<div><h4>3 · Ask IT and Legal before real use</h4><p>Free trials are for learning. Work use needs approval.</p>
+</div>
+</div>
+</div>
+<div class="box strong"><header><h4>Station · Find five companies · optional for ELOB</h4><span class=tag>5 min</span></header>
+<ol class="st"><li><span>Sign up free at <b>apollo.io</b> with a personal Google account.</span></li><li><span>Search companies: Logistics · Cairo · 50–200 staff.</span></li><li><span>Pick 5, and the job title you would contact.</span></li><li><span>Ask the Nerd for a 90-word first email to one of them.</span></li></ol>
+<figure class="prompt"><figcaption>Ask the Nerd</figcaption><blockquote>Write a 90-word first email to the operations director of [company], offering a fleet connectivity package. Friendly, no hard sell.</blockquote></figure>
+<p class="ck"><b>✓ Check</b> You did not reveal any emails: practice uses no credits and no personal data.</p>
+</div>
+<div class="when"><label class="ln "><span><b>I would call the Scout when</b></span><input type="text" name="p33-when" dir="auto"></label>
+</div>
+</section>
+<section class="page " id="p34" aria-label="Page 34">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Recap <i>34</i></b></div>
+<div class="ttl"><div><p class="k">Recap</p>
+<h2>Module 2: four things to keep</h2>
+</div>
+</div>
+<div class="box strong redh"><header><h4>Your AI team</h4></header>
+<div class="g g2 four"><div><i>I</i><h4>Slice it, test it, cast it.</h4><p>Don’t hand AI the whole job: give each piece to the right teammate.</p>
+</div>
+<div><i>II</i><h4>Words and numbers: the Nerd. Pictures and designs: the Artist.</h4><p>Not sure? Run it in both and keep what you’d use.</p>
+</div>
+<div><i>III</i><h4>Every recipe: right tool, clear prompt, your check.</h4><p>Your six recipes are in this workbook.</p>
+</div>
+<div><i>IV</i><h4>Specialists for special jobs.</h4><p>Librarian, Journalist, Designer, Secretary, Office Colleague, Scout.</p>
+</div>
+</div>
+</div>
+<div class="reflect"><p class="k">Reflect &amp; discuss <span class="tag">3 minutes</span></p>
+<label class="ar q"><span>Which of my weekly tasks has the most <i class="d f" role="img" aria-label="AI does it"></i> slices I could hand to AI tomorrow?</span><textarea name="p34-reflect-1" dir="auto" rows="2" placeholder="Your thoughts"></textarea></label>
+<label class="ar q"><span>Which AI teammate surprised me most today, and what will I use it for?</span><textarea name="p34-reflect-2" dir="auto" rows="2" placeholder="Your thoughts"></textarea></label>
+<label class="ar red"><span>My key takeaway from this module</span><textarea name="p34-takeaway" dir="auto" rows="2"></textarea></label>
+<label class="ar red"><span>My notes</span><textarea name="p34-notes" dir="auto" rows="4"></textarea></label>
+</div>
+</section>
+<section class="page " id="p35" aria-label="Page 35">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 3 · Safe and trustworthy AI <i>35</i></b></div>
+
+<img class="hero" src="img/module-3.jpg" alt="" loading="lazy"><p class="k bar">Module 3</p>
+<h2>Use it safely</h2>
+<p class="lead">What can go wrong, what never goes in, and the four questions to ask before you use any answer.</p>
+<h4 class="k">By the end of this module you can</h4><ul class="dots"><li>Spot the three ways AI goes wrong: made-up facts, unfair patterns, missing context.</li><li>Know exactly what never goes into an AI tool, and what to do instead.</li><li>Check any answer in ten seconds with True · Fair · Safe · Mine.</li></ul>
+<h3>Key concepts: my notes</h3>
+<label class="kc"><span><b>Three risks</b>Made up · unfair · no context</span><textarea name="p35-note-1" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>The red line</b>What never goes in</span><textarea name="p35-note-2" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>Human in the loop</b>Where my judgement stays</span><textarea name="p35-note-3" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>True · Fair · Safe · Mine</b>Four questions, ten seconds</span><textarea name="p35-note-4" dir="auto" rows="2"></textarea></label>
+</section>
+<section class="page " id="p36" aria-label="Page 36">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 3 · Safe and trustworthy AI <i>36</i></b></div>
+<div class="ttl"><div><p class="k">Safe and trustworthy AI</p>
+<h2>Three things that go wrong</h2>
+</div>
+</div>
+<p class="lead">Remember: it predicts what sounds right. All three risks come from that.</p>
+<div class="box "><header><i>1</i><h4>It makes things up</h4></header>
+<p>A confident answer with a wrong number, a fake source or a policy that doesn’t exist. Often called “hallucination”.</p>
+<div class="g g4 "><div class="box wash"><h4>Ask for the source</h4><p>“Where does this number come from? Give me the link.”</p>
+</div>
+<div class="box wash"><h4>Check numbers that matter</h4><p>Anything you will repeat to your manager or a customer.</p>
+</div>
+<div class="box wash"><h4>Give it permission to say “I don’t know”</h4><p>“If you’re not sure, say so instead of guessing.”</p>
+</div>
+<div class="box wash"><h4>Use the Journalist or the Librarian</h4><p>They show where each answer comes from.</p>
+</div>
+</div>
+</div>
+<div class="box "><header><i>2</i><h4>It repeats unfair patterns</h4></header>
+<p>It learned from people’s writing, including their biases about gender, age or background: job ads, performance feedback, shift plans, customer replies.</p>
+<div class="g g2 "><div class="box wash"><h4>Ask it to check itself</h4><p>“Is anything in this unfair to any group? Rewrite it to be neutral.”</p>
+</div>
+<div class="box wash"><h4>Never let it decide about people</h4><p>Hiring, ratings and discipline stay with you and HR.</p>
+</div>
+</div>
+</div>
+<div class="box "><header><i>3</i><h4>It doesn’t know your context</h4></header>
+<p>It doesn’t know today’s offers, your customer’s history or your company’s rules, unless you tell it.</p>
+<div class="g g3 "><div class="box wash"><h4>Your company</h4><p>Give it the source, like a Project or the Librarian.</p>
+</div>
+<div class="box wash"><h4>Today</h4><p>Ask it to search the web, and check the date of each source.</p>
+</div>
+<div class="box wash"><h4>The start of a long chat</h4><p>Start a new chat for a new task; repeat the key facts.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="page " id="p37" aria-label="Page 37">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 3 · Safe and trustworthy AI <i>37</i></b></div>
+
+<div class="g g2 "><div class="dark"><p class="k">The red line · what never goes in</p>
+<ul class="xs"><li><b>Customer details:</b> names, phone numbers, IDs, addresses.</li><li><b>Orange Cash and KYC data:</b> account or card details.</li><li><b>Employee details:</b> names with ratings, salaries or health.</li><li><b>Unreleased business information:</b> results, prices, plans or contracts.</li><li><b>Access details:</b> passwords, system screenshots, internal links.</li></ul>
+</div>
+<div class="box strong"><p class="k">The safe way · do this instead</p>
+<ul class="xs ok"><li><b>Replace names with roles:</b> “Customer A”, “Agent 2”.</li><li><b>Change the numbers:</b> keep the pattern, not the real data.</li><li><b>Practise with made-up examples:</b> the demo kit is safe to use.</li><li><b>Use approved tools for work data:</b> only what Orange IT has approved.</li><li><b>Not sure? Ask before, not after:</b> your manager or IT.</li></ul>
+</div>
+</div>
+<p class="small">Follow Orange’s own information security policy: it always comes before anything on this page.</p>
+<p class="end"><b>AI drafts. You check and fix. You decide and own it.</b> The more it matters to a customer, a colleague’s job or money, the more carefully you check. “The AI said so” is never an excuse.</p>
+<h3>Four questions, ten seconds, before you use any answer</h3>
+<div class="g g4 "><div class="box tf"><h3>True?</h3>
+<h4>Are the facts and numbers right?</h4><p>Check anything you will repeat. Ask for sources.</p>
+</div>
+<div class="box tf"><h3>Fair?</h3>
+<h4>Is it fair to everyone it affects?</h4><p>No group treated differently. No decisions about people.</p>
+</div>
+<div class="box tf"><h3>Safe?</h3>
+<h4>Did any private data go in or come out?</h4><p>No customer, employee or confidential company data.</p>
+</div>
+<div class="box tf"><h3>Mine?</h3>
+<h4>Would I sign it?</h4><p>Right tone, right context, and I can explain it.</p>
+</div>
+</div>
+</section>
+<section class="page " id="p38" aria-label="Page 38">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 3 · Your turn <i>38</i></b></div>
+<div class="ttl"><div><p class="k">Your turn</p>
+<h2>OK, not OK, or OK if…?</h2>
+</div>
+<span class=tag>In tables · 10 min</span></div>
+<p class="lead">For each card, decide: <b>OK</b>, <b>Not OK</b>, or <b>OK if…</b> and say the condition. Use the four questions: True · Fair · Safe · Mine. Open the suggested answer only after your table has decided.</p>
+<div class="g g2 cs"><fieldset class="box card"><legend><i>A</i> Pasting a customer’s complaint email, with name and number, to draft a reply.</legend><div class="opts"><label><input type="radio" name="p38-A" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-A" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-A" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-A-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>OK if…</b> you remove the name, number and account details first, and use an approved tool.</p>
+</details></fieldset>
+<fieldset class="box card"><legend><i>B</i> Asking for 10 ideas to cut queue time at your branch.</legend><div class="opts"><label><input type="radio" name="p38-B" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-B" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-B" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-B-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>OK</b> No private data, and you and your team decide which ideas to try.</p>
+</details></fieldset>
+<fieldset class="box card"><legend><i>C</i> Uploading your team’s appraisal ratings to “write fair feedback”.</legend><div class="opts"><label><input type="radio" name="p38-C" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-C" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-C" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-C-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>Not OK</b> Employee ratings are confidential, and AI must not judge people.</p>
+</details></fieldset>
+<fieldset class="box card"><legend><i>D</i> Using an AI summary of the monthly KPI report in your update to your director.</legend><div class="opts"><label><input type="radio" name="p38-D" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-D" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-D" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-D-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>OK if…</b> you check every number against the report before you send it.</p>
+</details></fieldset>
+<fieldset class="box card"><legend><i>E</i> Translating an internal procedure into Arabic with a free AI tool.</legend><div class="opts"><label><input type="radio" name="p38-E" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-E" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-E" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-E-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>OK if…</b> the procedure is not confidential, or the tool is approved, and a native speaker checks it.</p>
+</details></fieldset>
+<fieldset class="box card"><legend><i>F</i> Asking AI to rank three job candidates from their CVs.</legend><div class="opts"><label><input type="radio" name="p38-F" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-F" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-F" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-F-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>Not OK</b> Decisions about people stay with you and HR; CVs are personal data.</p>
+</details></fieldset>
+<fieldset class="box card"><legend><i>G</i> Making a poster for a new offer with ChatGPT and Canva.</legend><div class="opts"><label><input type="radio" name="p38-G" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-G" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-G" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-G-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>OK if…</b> the offer is already public and you check every price and word.</p>
+</details></fieldset>
+<fieldset class="box card"><legend><i>H</i> Letting a note-taker record a call with a corporate customer.</legend><div class="opts"><label><input type="radio" name="p38-H" value="OK"><span>OK</span></label>
+<label><input type="radio" name="p38-H" value="Not OK"><span>Not OK</span></label>
+<label><input type="radio" name="p38-H" value="OK if…"><span>OK if…</span></label>
+</div>
+<label class="ln "><span>The condition, or why</span><input type="text" name="p38-H-why" dir="auto"></label>
+<details class="view"><summary>Suggested answer</summary><p><b>OK if…</b> the customer agrees, the tool is approved by IT, and recording is allowed by policy.</p>
+</details></fieldset>
+</div>
+<p class="small">Orange’s own policies decide in the end. If your policy is stricter, it wins. Most real situations are “OK if”: the condition is the skill.</p>
+<h3>Extra practice: make it safe</h3>
+<p>A colleague wants to send this prompt to a free AI tool. Find everything that should never go in, then rewrite it so it is safe and still useful.</p>
+<figure class="prompt risky"><figcaption>The risky prompt</figcaption><blockquote>Write a reply to Ahmed Samir (mobile 0100 000 0000, national ID 2980101XXXXXXX). His Orange Cash wallet was charged 1,250 EGP twice on 3 November. Our internal refund rule is in the screenshot I attached. Promise him the money back today.</blockquote></figure>
+<div class="two2 box strong"><span>What should never go in</span><span>Safe replacement</span><input type="text" name="p38-never-1" dir="auto" aria-label="What should never go in 1"><input type="text" name="p38-safe-1" dir="auto" aria-label="Safe replacement 1"><input type="text" name="p38-never-2" dir="auto" aria-label="What should never go in 2"><input type="text" name="p38-safe-2" dir="auto" aria-label="Safe replacement 2"><input type="text" name="p38-never-3" dir="auto" aria-label="What should never go in 3"><input type="text" name="p38-safe-3" dir="auto" aria-label="Safe replacement 3"><input type="text" name="p38-never-4" dir="auto" aria-label="What should never go in 4"><input type="text" name="p38-safe-4" dir="auto" aria-label="Safe replacement 4"></div>
+<label class="ar red"><span>My safe prompt</span><textarea name="p38-prompt" dir="auto" rows="3"></textarea></label>
+<div class="opts chk"><label><input type="checkbox" name="p38-chk-True" value="yes"><span>True?</span></label>
+<label><input type="checkbox" name="p38-chk-Fair" value="yes"><span>Fair?</span></label>
+<label><input type="checkbox" name="p38-chk-Safe" value="yes"><span>Safe?</span></label>
+<label><input type="checkbox" name="p38-chk-Mine" value="yes"><span>Mine?</span></label>
+</div>
+<div class="reflect"><p class="k">Reflect &amp; discuss <span class="tag">3 minutes</span></p>
+<label class="ar q"><span>Have I ever pasted something into an AI tool, then wondered if I should have? What will I do differently?</span><textarea name="p38-reflect-1" dir="auto" rows="2" placeholder="Your thoughts"></textarea></label>
+<label class="ar q"><span>Which of the four questions will I find hardest to remember on a busy day?</span><textarea name="p38-reflect-2" dir="auto" rows="2" placeholder="Your thoughts"></textarea></label>
+<label class="ar red"><span>My key takeaway from this module</span><textarea name="p38-takeaway" dir="auto" rows="2"></textarea></label>
+</div>
+</section>
+<section class="page " id="p39" aria-label="Page 39">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 4 · Leading an AI-ready team <i>39</i></b></div>
+
+<img class="hero" src="img/module-4.jpg" alt="" loading="lazy"><p class="k bar">Module 4</p>
+<h2>Bring your team</h2>
+<p class="lead">You learned it today. Now: how to help your team use AI well, safely, and without fear.</p>
+<h4 class="k">By the end of this module you can</h4><ul class="dots"><li>Read how your team feels about AI, and what each group needs from you.</li><li>Run a 15-minute micro-sprint and a safe 72-hour experiment.</li><li>Leave with a realistic 30-day plan and a message for your team.</li></ul>
+<h3>Key concepts: my notes</h3>
+<label class="kc"><span><b>How my team feels</b>Excited · worried · not interested</span><textarea name="p39-note-1" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>Map the gaps</b>Three questions and a Champion</span><textarea name="p39-note-2" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>Micro-sprints and sandboxes</b>15 minutes · 72 hours</span><textarea name="p39-note-3" dir="auto" rows="2"></textarea></label>
+<label class="kc"><span><b>Momentum</b>Share · save · thank</span><textarea name="p39-note-4" dir="auto" rows="2"></textarea></label>
+</section>
+<section class="page " id="p40" aria-label="Page 40">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 4 · Leading an AI-ready team <i>40</i></b></div>
+
+<h3>Your team feels the same mix</h3>
+<div class="g g3 "><div class="box "><p class="k">Some are excited</p>
+<p><em>Already using it, maybe without telling you.</em><br><b>They need:</b> rules, so they use it safely.</p>
+</div>
+<div class="box "><p class="k">Some are worried</p>
+<p><em>“Will AI take my job?” “Will I look slow?”</em><br><b>They need:</b> to hear what AI is for, from you.</p>
+</div>
+<div class="box "><p class="k">Some are not interested</p>
+<p><em>“I don’t have time to learn something new.”</em><br><b>They need:</b> one small win that saves them time this week.</p>
+</div>
+</div>
+<h3>Four stages, 30 days</h3>
+<div class="g g4 "><div class="box "><p class="k">Week 1</p>
+<h4>Map the gaps</h4><p>Find out where each person is, and which tasks eat their time.</p>
+</div>
+<div class="box "><p class="k">Weeks 2–4</p>
+<h4>Micro-sprints</h4><p>15 minutes a week: one tool, one task, together.</p>
+</div>
+<div class="box "><p class="k">Anytime</p>
+<h4>Sandboxes</h4><p>72-hour, low-risk experiments with fake data.</p>
+</div>
+<div class="box "><p class="k">Every week</p>
+<h4>Momentum</h4><p>Share wins, save good prompts, thank people.</p>
+</div>
+</div>
+<div class="box "><header><h4>Stage 1 · Map the gaps</h4></header>
+<ol class="st"><li><span>Ask three questions in your team meeting: “Have you used AI this month?” · “Which task takes you the most time each week?” · “What worries you about AI?”</span></li><li><span>Place each person on the map: Newcomer · Explorer · Practitioner · Champion.</span></li><li><span>Pick one Champion: someone already using AI, who can help others. Not always the most senior person.</span></li><li><span>List the top 3 time-eating tasks. These become your micro-sprints.</span></li></ol>
+<p class="box wash"><b>Example · Branch 07:</b> 12 people: 5 Newcomers, 4 Explorers, 2 Practitioners, 1 Champion (Salma, the new joiner). Top time-eaters: shift handover notes, offer questions from customers, the weekly report.</p>
+<div class="g g4 "><label class="ln "><span>Newcomers</span><input type="text" name="p40-newcomers" inputmode="numeric" dir="auto" placeholder="How many?"></label>
+<label class="ln "><span>Explorers</span><input type="text" name="p40-explorers" inputmode="numeric" dir="auto" placeholder="How many?"></label>
+<label class="ln "><span>Practitioners</span><input type="text" name="p40-practitioners" inputmode="numeric" dir="auto" placeholder="How many?"></label>
+<label class="ln "><span>Champions</span><input type="text" name="p40-champions" inputmode="numeric" dir="auto" placeholder="How many?"></label>
+</div>
+<label class="ar "><span>My team’s top 3 time-eating tasks</span><textarea name="p40-tasks" dir="auto" rows="3"></textarea></label>
+</div>
+<div class="box "><header><h4>Stage 2 · A micro-sprint in 15 minutes</h4></header>
+<div class="g g3 "><p class="mn"><i>5</i><span>minutes<br>You show one recipe from today.</span></p>
+<p class="mn"><i>8</i><span>minutes<br>Everyone tries it, on fake data.</span></p>
+<p class="mn"><i>2</i><span>minutes<br>Each person says: “I will use this for…”</span></p>
+</div>
+</div>
+</section>
+<section class="page " id="p41" aria-label="Page 41">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 4 · Leading an AI-ready team <i>41</i></b></div>
+
+<h3>Micro-sprints by department</h3>
+<div class="g g4 "><div class="box "><p class="k">Care</p>
+<ul class="dots"><li>Draft a calm reply to an angry (made-up) complaint</li><li>Summarise a long complaint thread into 3 lines</li><li>Practise a tough call by voice with the Artist</li></ul>
+</div>
+<div class="box "><p class="k">Retail</p>
+<ul class="dots"><li>Turn the offer sheet into a 1-page staff briefing</li><li>Make a poster for a new offer in Canva</li><li>Shift handover notes with a skill</li></ul>
+</div>
+<div class="box "><p class="k">Network</p>
+<ul class="dots"><li>Explain a technical issue in simple words for customers</li><li>Excel formulas that flag abnormal changes</li><li>Summarise a long vendor document</li></ul>
+</div>
+<div class="box "><p class="k">Finance</p>
+<ul class="dots"><li>Clean and sort a messy (fake) sheet</li><li>Write formulas and explain them</li><li>Turn a report into a short update for the director</li></ul>
+</div>
+</div>
+<p class="small">Always fake or approved data.</p>
+<div class="box "><header><h4>Stage 3 · Small, safe experiments</h4></header>
+<div class="g g2 "><div><p class="k">The rules</p>
+<ul class="dots"><li><b>72 hours</b>, one small question.</li><li><b>Fake or approved data</b> only.</li><li><b>Nothing goes to customers</b> until you check it.</li><li><b>Share what you learned</b>, even if it failed.</li></ul>
+</div>
+<div><p class="k">Ideas to start with</p>
+<ul class="dots"><li>Can a Project answer the 10 most common offer questions?</li><li>Can a skill write our handover note in our format?</li><li>Does a dashboard save time in the weekly meeting?</li><li>Which tool writes the best Arabic customer reply?</li></ul>
+</div>
+</div>
+<p class="small">A failed experiment that taught you something is a success. Say so out loud.</p>
+</div>
+<h3>Stage 4 · Make it normal</h3>
+<div class="g g3 "><div class="box "><p class="k">Share</p>
+<h4>One win a week</h4><p>30 seconds in your team meeting: “This saved me 20 minutes.”</p>
+</div>
+<div class="box "><p class="k">Save</p>
+<h4>A team prompt library</h4><p>A shared file or Project with the prompts that worked. New joiners start from your best, not from zero.</p>
+</div>
+<div class="box "><p class="k">Thank</p>
+<h4>The people who try</h4><p>Thank effort, not only results. Especially the worried ones.</p>
+</div>
+</div>
+<div class="dark"><p class="big">Your job is not to make everyone an expert.</p>
+<p>It is to make AI safe, useful and normal in your team. Tie it to your team’s real goals: time saved, faster replies, fewer errors.</p>
+</div>
+</section>
+<section class="page " id="p42" aria-label="Page 42">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 4 · Extra practice <i>42</i></b></div>
+<div class="ttl"><div><p class="k">Scenarios</p>
+<h2>Leading through AI: three scenarios</h2>
+</div>
+<span class=tag>On your own · 10 min</span></div>
+<p class="lead">Three people you will probably meet in your own team. Read the approach, then write what you would actually do. Use this after the session, or when your trainer asks.</p>
+<div class="scn"><h3>1. The worried agent</h3>
+<p><b>Scenario:</b> Mona has been on your team for nine years. In the team meeting she asks, quietly, whether AI will replace her job.</p>
+<p><b>Leadership approach:</b> <span class="rt">Reassure with facts: AI takes over tasks, not jobs. Show her one task it can take off her desk, and make her your partner in testing it.</span></p>
+<label class="ar "><span><b>Moving forward:</b> What will you say to Mona, in your own words?</span><textarea name="p42-1" dir="auto" rows="3"></textarea></label>
+</div>
+<div class="scn"><h3>2. The quiet user</h3>
+<p><b>Scenario:</b> Karim’s reports have suddenly become faster and better written. You find out he pastes customer complaints into a free AI tool.</p>
+<p><b>Leadership approach:</b> <span class="rt">Thank him for the initiative, then set the rule: what never goes in. Ask him to show his best prompt, with fake data, at the next micro-sprint.</span></p>
+<label class="ar "><span><b>Moving forward:</b> How will you fix the risk without killing his enthusiasm?</span><textarea name="p42-2" dir="auto" rows="3"></textarea></label>
+</div>
+<div class="scn"><h3>3. The busy sceptic</h3>
+<p><b>Scenario:</b> Nour, one of your best performers, says she has no time for “another new tool”.</p>
+<p><b>Leadership approach:</b> <span class="rt">Find one small win: her most time-eating weekly task. Run one recipe on it together for ten minutes.</span></p>
+<label class="ar "><span><b>Moving forward:</b> Which of her tasks would you start with, and when?</span><textarea name="p42-3" dir="auto" rows="3"></textarea></label>
+</div>
+</section>
+<section class="page " id="p43" aria-label="Page 43">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 4 · Your turn <i>43</i></b></div>
+<div class="ttl"><div><p class="k">Your turn</p>
+<h2>Your 30-day plan</h2>
+</div>
+<span class=tag>On your own · 10 min</span></div>
+<div class="box strong"><div class="wk"><p><b>Week 1</b>Map</p>
+<label class="ln "><span>My 3 questions on</span><input type="text" name="p43-date" dir="auto"></label>
+<label class="ln "><span>My Champion</span><input type="text" name="p43-champion" dir="auto"></label>
+</div>
+<div class="wk"><p><b>Week 2</b>Sprint 1</p>
+<label class="ln "><span>Recipe</span><input type="text" name="p43-recipe-1" dir="auto"></label>
+<label class="ln "><span>For the task</span><input type="text" name="p43-task-1" dir="auto"></label>
+</div>
+<div class="wk"><p><b>Week 3</b>Sprint 2 + sandbox</p>
+<label class="ln "><span>Recipe</span><input type="text" name="p43-recipe-2" dir="auto"></label>
+<label class="ln "><span>Experiment</span><input type="text" name="p43-experiment" dir="auto"></label>
+</div>
+<div class="wk"><p><b>Week 4</b>Share</p>
+<label class="ln "><span>Win to share</span><input type="text" name="p43-win" dir="auto"></label>
+<div class="opts chk"><label><input type="checkbox" name="p43-library" value="yes"><span>Prompt library started</span></label>
+</div>
+</div>
+</div>
+<p class="small">Keep it realistic: 15 minutes a week is enough. Then share one line with your table.</p>
+<label class="ln "><span><b>The first thing my team will try is</b></span><input type="text" name="p43-first" dir="auto"></label>
+<div class="box "><header><h4>What your team needs to hear from you</h4></header>
+<p class="quote">“AI is a tool to help us with the boring and repetitive parts of our work, so we have more time for customers and for each other. We’ll learn it together, with clear rules on what never goes in. You stay in charge of every decision, and if you’re worried about something, come and talk to me.”</p>
+<p class="small">A starting point, not a script. Be honest: don’t promise what you can’t promise.</p>
+<label class="ar red"><span>My message, in my own words</span><textarea name="p43-message" dir="auto" rows="4"></textarea></label>
+</div>
+<div class="reflect"><p class="k">Reflect &amp; discuss <span class="tag">3 minutes</span></p>
+<label class="ar q"><span>Who might resist, and what will I say to them?</span><textarea name="p43-reflect-1" dir="auto" rows="2" placeholder="Your thoughts"></textarea></label>
+<label class="ar red"><span>My key takeaway from this module</span><textarea name="p43-takeaway" dir="auto" rows="2"></textarea></label>
+</div>
+</section>
+<section class="page " id="p44" aria-label="Page 44">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 4 · Extra practice <i>44</i></b></div>
+<div class="ttl"><div><p class="k">Your turn</p>
+<h2>Setting SMART goals for using AI</h2>
+</div>
+<span class=tag>On your own · 10 min</span></div>
+<p class="lead">Turn your 30-day plan into goals you can check. The first row is an example; write your own goals below it. Use this after the session, or when your trainer asks.</p>
+<div class="smart" role="table"><div role="row" class="h"><span role="columnheader">My goal</span><span role="columnheader">Specific</span><span role="columnheader">Measurable</span><span role="columnheader">Achievable</span><span role="columnheader">Relevant</span><span role="columnheader">Time-bound</span></div>
+<div role="row" class="e"><span role="cell" data-h="My goal">Use AI for the weekly report</span><span role="cell" data-h="Specific">The Nerd drafts the KPI summary every Sunday</span><span role="cell" data-h="Measurable">Report takes 30 min, not 90</span><span role="cell" data-h="Achievable">One recipe I already tried</span><span role="cell" data-h="Relevant">My director reads it every week</span><span role="cell" data-h="Time-bound">Starting next Sunday, for 4 weeks</span></div>
+<div role="row"><span role="cell" data-h="My goal"><textarea name="p44-1-1" dir="auto" rows="3" aria-label="Goal 1: My goal"></textarea></span><span role="cell" data-h="Specific"><textarea name="p44-1-2" dir="auto" rows="3" aria-label="Goal 1: Specific"></textarea></span><span role="cell" data-h="Measurable"><textarea name="p44-1-3" dir="auto" rows="3" aria-label="Goal 1: Measurable"></textarea></span><span role="cell" data-h="Achievable"><textarea name="p44-1-4" dir="auto" rows="3" aria-label="Goal 1: Achievable"></textarea></span><span role="cell" data-h="Relevant"><textarea name="p44-1-5" dir="auto" rows="3" aria-label="Goal 1: Relevant"></textarea></span><span role="cell" data-h="Time-bound"><textarea name="p44-1-6" dir="auto" rows="3" aria-label="Goal 1: Time-bound"></textarea></span></div>
+<div role="row"><span role="cell" data-h="My goal"><textarea name="p44-2-1" dir="auto" rows="3" aria-label="Goal 2: My goal"></textarea></span><span role="cell" data-h="Specific"><textarea name="p44-2-2" dir="auto" rows="3" aria-label="Goal 2: Specific"></textarea></span><span role="cell" data-h="Measurable"><textarea name="p44-2-3" dir="auto" rows="3" aria-label="Goal 2: Measurable"></textarea></span><span role="cell" data-h="Achievable"><textarea name="p44-2-4" dir="auto" rows="3" aria-label="Goal 2: Achievable"></textarea></span><span role="cell" data-h="Relevant"><textarea name="p44-2-5" dir="auto" rows="3" aria-label="Goal 2: Relevant"></textarea></span><span role="cell" data-h="Time-bound"><textarea name="p44-2-6" dir="auto" rows="3" aria-label="Goal 2: Time-bound"></textarea></span></div>
+<div role="row"><span role="cell" data-h="My goal"><textarea name="p44-3-1" dir="auto" rows="3" aria-label="Goal 3: My goal"></textarea></span><span role="cell" data-h="Specific"><textarea name="p44-3-2" dir="auto" rows="3" aria-label="Goal 3: Specific"></textarea></span><span role="cell" data-h="Measurable"><textarea name="p44-3-3" dir="auto" rows="3" aria-label="Goal 3: Measurable"></textarea></span><span role="cell" data-h="Achievable"><textarea name="p44-3-4" dir="auto" rows="3" aria-label="Goal 3: Achievable"></textarea></span><span role="cell" data-h="Relevant"><textarea name="p44-3-5" dir="auto" rows="3" aria-label="Goal 3: Relevant"></textarea></span><span role="cell" data-h="Time-bound"><textarea name="p44-3-6" dir="auto" rows="3" aria-label="Goal 3: Time-bound"></textarea></span></div>
+<div role="row"><span role="cell" data-h="My goal"><textarea name="p44-4-1" dir="auto" rows="3" aria-label="Goal 4: My goal"></textarea></span><span role="cell" data-h="Specific"><textarea name="p44-4-2" dir="auto" rows="3" aria-label="Goal 4: Specific"></textarea></span><span role="cell" data-h="Measurable"><textarea name="p44-4-3" dir="auto" rows="3" aria-label="Goal 4: Measurable"></textarea></span><span role="cell" data-h="Achievable"><textarea name="p44-4-4" dir="auto" rows="3" aria-label="Goal 4: Achievable"></textarea></span><span role="cell" data-h="Relevant"><textarea name="p44-4-5" dir="auto" rows="3" aria-label="Goal 4: Relevant"></textarea></span><span role="cell" data-h="Time-bound"><textarea name="p44-4-6" dir="auto" rows="3" aria-label="Goal 4: Time-bound"></textarea></span></div>
+</div>
+</section>
+<section class="page " id="p45" aria-label="Page 45">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Close <i>45</i></b></div>
+
+<img class="hero" src="img/close.jpg" alt="" loading="lazy"><p class="k bar">Close</p>
+<h2>One commitment</h2>
+<p class="lead">Small and specific beats big and vague.</p>
+<div class="commit"><label><span>“On Sunday morning, I will use</span><input type="text" name="p45-tool" dir="auto"></label>
+<label><span>for</span><input type="text" name="p45-task" dir="auto"></label>
+<label><span>, and I will show it to</span><input type="text" name="p45-who" dir="auto"><span>.”</span></label>
+</div>
+<p class="small">Say it to the person next to you before you leave.</p>
+<div class="cut"><div class="dark"><p class="k">Your take-home card</p>
+<div class="tk"><em>Module 1</em><b>Give it a brief, not a question.</b><span>CLEAR: Context · Level · Expectation · Action · Result format.</span></div>
+<div class="tk"><em>Module 1</em><b>It predicts what sounds right.</b><span>So you always check.</span></div>
+<div class="tk"><em>Module 2</em><b>Slice it, test it, cast it.</b><span>Don’t hand AI the whole job.</span></div>
+<div class="tk"><em>Module 2</em><b>Nerd for words and numbers, Artist for pictures.</b><span>Specialists for special jobs. Not sure? Try both.</span></div>
+<div class="tk"><em>Module 3</em><b>True · Fair · Safe · Mine.</b><span>Four questions before you use any answer.</span></div>
+<div class="tk"><em>Module 4</em><b>15 minutes a week.</b><span>Make AI safe, useful and normal in your team.</span></div>
+<p class="big">AI drafts, <em>you decide.</em></p>
+</div>
+</div>
+<div class="box redh"><header><h4>Thank you</h4></header>
+<p>Keep this workbook. Every prompt in it still works next week, on your own tasks. On a shared laptop, clear your answers before you leave.</p>
+<div class="acts"><button type="button" class="main" data-print>Save as PDF</button><button type="button" id="wipe">Clear my answers</button></div>
+</div>
+</section>
+<section class="page " id="p46" aria-label="Page 46">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Notes <i>46</i></b></div>
+<div class="ttl"><div><p class="k">Notes</p>
+<h2>My notes</h2>
+</div>
+</div>
+<div class="box "><label class="ar"><span class="vh">My notes</span><textarea name="p46-notes" dir="auto" rows="22"></textarea></label>
+</div>
+</section>
+<section class="page " id="p47" aria-label="Page 47">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>AI Startup Sprint <i>47</i></b></div>
+
+<img class="hero" src="img/sprint.jpg" alt="" loading="lazy"><p class="k bar">The final challenge</p>
+<h2>AI Startup Sprint</h2>
+<p class="lead">Your table is now a startup. You have 70 minutes, an AI team, and a panel of investors waiting.</p>
+<div class="g g4 "><div class="box num"><p class="k">1</p>
+<h4>Teams of 4–5</h4><p>A Champion leads each table.</p>
+</div>
+<div class="box num"><p class="k">2</p>
+<h4>Your staff: the AI team</h4><p>The tools you met today, nobody else.</p>
+</div>
+<div class="box num"><p class="k">3</p>
+<h4>Your market</h4><p>A service for Egyptian customers or small businesses.</p>
+</div>
+<div class="box num"><p class="k">4</p>
+<h4>Your goal</h4><p>A 3-minute pitch with 3 slides.</p>
+</div>
+</div>
+<p class="small">Made-up company, made-up numbers. Real Orange data never goes in, even here.</p>
+<h3>Five roles</h3>
+<div class="box "><label class="ln role"><span><b>CEO</b> Keeps time, makes final decisions.</span><input type="text" name="p47-ceo" dir="auto"></label>
+<label class="ln role"><span><b>Prompt lead</b> Writes the CLEAR prompts.</span><input type="text" name="p47-prompt" dir="auto"></label>
+<label class="ln role"><span><b>Checker</b> Asks the four questions on every output.</span><input type="text" name="p47-checker" dir="auto"></label>
+<label class="ln role"><span><b>Designer</b> Builds the slides with Gamma, or ChatGPT + Canva.</span><input type="text" name="p47-designer" dir="auto"></label>
+<label class="ln role"><span><b>Pitcher</b> Presents to the investors.</span><input type="text" name="p47-pitcher" dir="auto"></label>
+</div>
+<h3>Six rounds, one company</h3>
+<div class="box "><table class="pos rnd"><thead><tr><th>Round</th><th>Time</th><th>Task</th></tr></thead><tbody><tr><td><b>1 Concept</b></td><td>10 min</td><td>AI gives you 3 business ideas. Pick one and give it a name.</td></tr><tr><td><b>2 Slice and cast</b></td><td>10 min</td><td>Slice your launch into tasks. Cast each one: who does it, AI or you?</td></tr><tr><td><b>3 Build</b></td><td>25 min</td><td>Offer, Arabic/English tagline, a complaint-reply template, and 3 pitch slides.</td></tr><tr><td><b>4 Twist cards</b></td><td>during Build</td><td>The trainer drops problems on your table. Handle them.</td></tr><tr><td><b>5 Your team</b></td><td>5 min</td><td>One line: how will your startup’s staff use AI safely?</td></tr><tr><td><b>6 Pitch</b></td><td>3 min each</td><td>Present to the investor panel. Questions after.</td></tr></tbody></table>
+</div>
+<div class="box "><header><h4>Round 1 · starter prompt</h4></header>
+<figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>We are a team of 5 managers starting a small company in Egypt. Suggest 3 different business ideas for a service that helps Egyptian customers or small businesses, which a small team could launch in 3 months with a small budget. For each: the problem it solves, who pays, and one risk. Then ask us 3 questions to help us choose.</blockquote></figure>
+<p class="small">Run it in both stars. Push back once. Decide as a team: the AI suggests; the CEO decides.</p>
+</div>
+</section>
+<section class="page " id="p48" aria-label="Page 48">
+<div class="run"><span>AI Playbook for First Line Managers · Participant workbook</span><b>AI Startup Sprint <i>48</i></b></div>
+<div class="ttl"><div><p class="k">Round 6 · 3 minutes</p>
+<h2>Three slides, three minutes</h2>
+</div>
+</div>
+<div class="box redh"><header><i>1</i><h4>The company</h4></header>
+<p>Name, tagline (Arabic and English), the problem, the customer, the offer and price.</p>
+<div class="g g2 "><label class="ln "><span>Company name</span><input type="text" name="p48-name" dir="auto"></label>
+<label class="ln "><span>Offer and price</span><input type="text" name="p48-offer" dir="auto"></label>
+<label class="ln "><span>Tagline in Arabic</span><input type="text" name="p48-tag-ar" dir="rtl" lang="ar"></label>
+<label class="ln "><span>Tagline in English</span><input type="text" name="p48-tag-en" dir="auto"></label>
+</div>
+<label class="ar "><span>The problem and the customer</span><textarea name="p48-problem" dir="auto" rows="2"></textarea></label>
+<div class="g g2 "><label class="ln "><span><b>We help</b></span><input type="text" name="p48-help" dir="auto"></label>
+<label class="ln "><span><b>to</b></span><input type="text" name="p48-to" dir="auto"></label>
+</div>
+</div>
+<div class="box redh"><header><i>2</i><h4>How AI built it</h4></header>
+<label class="ar "><span>Our slice-and-cast map: which tasks AI did, which we did</span><textarea name="p48-map" dir="auto" rows="3"></textarea></label>
+<label class="ar "><span>Twist 1, and how we handled it</span><textarea name="p48-twist-1" dir="auto" rows="2"></textarea></label>
+<label class="ar "><span>Twist 2, and how we handled it</span><textarea name="p48-twist-2" dir="auto" rows="2"></textarea></label>
+<label class="ar "><span>One prompt we are proud of</span><textarea name="p48-prompt" dir="auto" rows="3"></textarea></label>
+<label class="ar "><span>One AI mistake we caught on our own (bonus: +5)</span><textarea name="p48-mistake" dir="auto" rows="2"></textarea></label>
+</div>
+<div class="box redh"><header><i>3</i><h4>Your people</h4></header>
+<label class="ar "><span>How our staff will use AI safely: one rule, one habit, one first step</span><textarea name="p48-people" dir="auto" rows="3"></textarea></label>
+</div>
+<h3>What wins</h3>
+<div class="g g4 "><div class="box num"><p class="k">25</p>
+<h4>The idea</h4><p>Real problem, clear customer, could actually work.</p>
+</div>
+<div class="box num"><p class="k">25</p>
+<h4>Use of AI</h4><p>Right tool for each task, CLEAR prompts, smart slicing.</p>
+</div>
+<div class="box num"><p class="k">25</p>
+<h4>The twists</h4><p>Spotted the problem, fixed it, stayed safe.</p>
+</div>
+<div class="box num"><p class="k">25</p>
+<h4>The pitch</h4><p>Clear, on time, and they can explain how AI helped.</p>
+</div>
+</div>
+</section>
+<section class="page back" aria-label="Back cover"><img class="art" src="img/cover-art.png" alt="" loading="lazy"><div><img class="bel" src="img/believing.png" alt="Believing in People" loading="lazy"><address><a href="https://www.redrockinternational.com">www.redrockinternational.com</a><span>Facebook: redrockinternational</span><span>Instagram: redrockegypt</span><a href="tel:+201270111166">+2 012 70111 166</a></address></div>
+</section>
+</main>
+</form>
+<datalist id="team"><option value="Me"><option value="The Nerd"><option value="The Artist"><option value="The Librarian"><option value="The Journalist"><option value="The Designer"><option value="The Secretary"><option value="The Office Colleague"><option value="The Scout"></datalist>
+<script src="script.js"></script>
+</body>
+</html>
