@@ -12,7 +12,7 @@
 </head>
 <body>
 <div class="bar"><button type="button" id="prev" aria-label="Previous page">‹</button><label><span class="vh">Go to page</span><select id="go"><option value="1">1 · Cover</option><option value="2">2 · Table of contents</option><option value="3">3 · Who we are</option><option value="4">4 · Our methodology</option><option value="5">5 · How to use this workbook</option><option value="6">6 · Module 1: Understanding GenAI</option><option value="7">7 · Six ideas to keep</option><option value="8">8 · A prompt is a brief, not a question</option><option value="9">9 · Your tasks: bad vs good</option><option value="10">10 · Your tasks 4 to 6</option><option value="11">11 · Your tasks 7 and 8, and fix your own</option><option value="12">12 · Five rules and your own CLEAR prompt</option><option value="13">13 · Module 1: four things to keep</option><option value="14">14 · Module 2: Meet your AI team</option><option value="15">15 · Your AI team</option><option value="16">16 · Slice it. Test it. Cast it.</option><option value="17">17 · Your turn: slice your own task</option><option value="18">18 · The Nerd · Claude</option><option value="19">19 · The Nerd: tasks 1 to 3</option><option value="20">20 · The Nerd: tasks 4 and 5</option><option value="21">21 · The Nerd: complaints report and Excel</option><option value="22">22 · The Artist · ChatGPT</option><option value="23">23 · The Artist: your turn</option><option value="24">24 · Six needs, six recipes</option><option value="25">25 · Recipes 3 and 4</option><option value="26">26 · Recipes 5 and 6</option><option value="27">27 · Your turn: pick two recipes</option><option value="28">28 · The Librarian · Gemini Notebook</option><option value="29">29 · The Journalist · Perplexity</option><option value="30">30 · The Designer · Gamma</option><option value="31">31 · The Secretary · Otter</option><option value="32">32 · The Office Colleague · Copilot</option><option value="33">33 · The Scout · Apollo</option><option value="34">34 · Module 2: four things to keep</option><option value="35">35 · Module 3: Use it safely</option><option value="36">36 · Three things that go wrong</option><option value="37">37 · The red line and four questions</option><option value="38">38 · Scenario cards A to H</option><option value="39">39 · Module 4: Bring your team</option><option value="40">40 · Four stages, 30 days</option><option value="41">41 · Micro-sprints, experiments, momentum</option><option value="42">42 · Leading through AI: three scenarios</option><option value="43">43 · Your 30-day plan</option><option value="44">44 · My SMART goals</option><option value="45">45 · One commitment and take-home card</option><option value="46">46 · My notes</option><option value="47">47 · AI Startup Sprint: the brief</option><option value="48">48 · AI Startup Sprint: your pitch</option></select></label>
-<button type="button" id="next" aria-label="Next page">›</button><span id="status" role="status"></span><button type="button" class="main" data-print>Save as PDF</button></div>
+<button type="button" id="next" aria-label="Next page">›</button><span id="status" role="status"></span><a class="fbtn" href="#files">Files</a><button type="button" class="main" data-print>Save as PDF</button></div>
 <form id="workbook" autocomplete="off">
 <main>
 <section class="page cover" id="p1" aria-label="Page 1">
@@ -62,8 +62,9 @@
 </div>
 <h3>Today, in five parts</h3>
 <div class="g g2 "><a class="box part" href="#p6"><i>I</i><span><b>How GenAI works</b>What it is, how it learns, and how to brief it.</span></a><a class="box part" href="#p14"><i>II</i><span><b>Your AI team</b>Slice your tasks; meet the Nerd, the Artist and six specialists.</span></a><a class="box part" href="#p35"><i>III</i><span><b>Safe and trustworthy AI</b>Three risks, the red line, four questions.</span></a><a class="box part" href="#p39"><i>IV</i><span><b>An AI-ready team</b>Your 30-day plan to bring your team along.</span></a><a class="box part" href="#p47"><i>V</i><span><b>Build a company with AI</b>The AI Startup Sprint: your table, 70 minutes, a panel of investors.</span></a></div>
-<h3>Practice files</h3>
-<p>Every task uses the <b>demo kit</b>: made-up files for a fictional Branch 07 (shift reports, a late-delivery email, an offer sheet, a returns procedure, messy shift notes, a complaints report and a KPI sheet). Safe to use in any tool.</p>
+<div class="fh" id="files"><h3>Practice files: the demo kit</h3><a class="btn" href="files/ai-playbook-demo-kit.zip" download>Download all (zip)</a></div>
+<p>Every task uses these made-up files for a fictional Branch 07. Safe to use in any tool.</p>
+<ul class="files"><li><a href="files/late-delivery-email.txt" target="_blank" rel="noopener">Late-delivery email</a><span>Text · pages 19, 25</span></li><li><a href="files/shift-report-sunday.docx" download>Shift report: Sunday</a><span>Word · page 19</span></li><li><a href="files/shift-report-monday.docx" download>Shift report: Monday</a><span>Word · page 19</span></li><li><a href="files/shift-report-tuesday.docx" download>Shift report: Tuesday</a><span>Word · page 19</span></li><li><a href="files/standing-instructions.txt" target="_blank" rel="noopener">Standing instructions</a><span>Text · page 19</span></li><li><a href="files/offer-sheet.xlsx" download>Offer sheet</a><span>Excel · pages 19, 23, 28</span></li><li><a href="files/returns-procedure.docx" download>Returns procedure</a><span>Word · pages 19, 28</span></li><li><a href="files/messy-shift-notes.txt" target="_blank" rel="noopener">Messy shift notes</a><span>Text · pages 20, 26</span></li><li><a href="files/complaints-report-october.docx" download>Complaints report</a><span>Word · pages 21, 24, 32</span></li><li><a href="files/kpi-sheet.xlsx" download>KPI sheet</a><span>Excel · pages 21, 22, 26</span></li></ul>
 <h3>Where your answers go</h3>
 <p>They are saved in this browser, on this device only. Nobody else can see them, and they won’t appear on another phone or laptop.</p>
 <div class="dark"><p class="k">One rule for the whole day</p>
@@ -463,14 +464,14 @@
 </div>
 </div>
 <div class="box "><header><i>1</i><h4>Try both: ask, then hand over</h4><span class=tag>8 min</span></header>
-<ol class="st"><li><span><b>Ask:</b> paste the late-delivery email from the demo kit with the first prompt.</span></li><li><span><b>Hand over:</b> upload the 3 shift reports and paste the second prompt.</span></li><li><span><b>Compare:</b> which one saved you more time? Which needed more checking?</span></li></ol>
+<ol class="st"><li><span><b>Ask:</b> paste the <a href="files/late-delivery-email.txt" target="_blank" rel="noopener">late-delivery email</a> from the demo kit with the first prompt.</span></li><li><span><b>Hand over:</b> upload the 3 shift reports (<a href="files/shift-report-sunday.docx" download>Sunday</a>, <a href="files/shift-report-monday.docx" download>Monday</a>, <a href="files/shift-report-tuesday.docx" download>Tuesday</a>) and paste the second prompt.</span></li><li><span><b>Compare:</b> which one saved you more time? Which needed more checking?</span></li></ol>
 <figure class="prompt"><figcaption>Ask</figcaption><blockquote>Rewrite this to sound firmer but polite.</blockquote></figure>
 <figure class="prompt"><figcaption>Hand over</figcaption><blockquote>Read these 3 shift reports. Give me a one-page summary for my manager and a table of the 5 most important actions: issue, action, owner, deadline. Tell me which report each point came from.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> Every action points to a real line in a report. Nothing invented.</p>
 <label class="ar "><span>My comparison</span><textarea name="p19-compare" dir="auto" rows="2"></textarea></label>
 </div>
 <div class="box "><header><i>2</i><h4>Build your branch project</h4><span class=tag>10 min</span></header>
-<ol class="st"><li><span>Create the project “Retail Branch Assistant”.</span></li><li><span>Paste the standing instructions below into the project.</span></li><li><span>Upload two files from the demo kit: the offer sheet and the returns procedure.</span></li><li><span>Ask the prompt. Then open a <b>new</b> chat in the project and ask about returns, without explaining anything.</span></li></ol>
+<ol class="st"><li><span>Create the project “Retail Branch Assistant”.</span></li><li><span>Paste the standing instructions below into the project.</span></li><li><span>Upload two files from the demo kit: the <a href="files/offer-sheet.xlsx" download>offer sheet</a> and the <a href="files/returns-procedure.docx" download>returns procedure</a>.</span></li><li><span>Ask the prompt. Then open a <b>new</b> chat in the project and ask about returns, without explaining anything.</span></li></ol>
 <figure class="prompt"><figcaption>Standing instructions</figcaption><blockquote>I manage a 12-person retail branch in Cairo. Always answer briefly, in a friendly tone, and offer an Arabic version if I ask. Use the files in this project before anything else.</blockquote></figure>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>A customer wants a prepaid bundle with at least 10 GB a month for under 150 EGP. Which of our bundles fits best, and what should my agent say? Use only our offer sheet.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> The second chat already knows your branch and files. If it answers from the internet instead of your sheet, say so and ask again.</p>
@@ -485,7 +486,7 @@
 <div class="run"><img src="img/orange.png" alt="Orange" width="480" height="480"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Nerd · your turn <i>20</i></b></div>
 
 <div class="box "><header><i>4</i><h4>Teach it your handover note (a skill)</h4><span class=tag>10 min</span></header>
-<ol class="st"><li><span>Settings → Customize → Skills → Add → Create a skill.</span></li><li><span>Name it “Shift handover note”. Description: use when I paste shift notes.</span></li><li><span>Paste the method below, or write your own.</span></li><li><span>Test it in a new chat: paste the messy notes from the demo kit and just say “Handover note, please.”</span></li></ol>
+<ol class="st"><li><span>Settings → Customize → Skills → Add → Create a skill.</span></li><li><span>Name it “Shift handover note”. Description: use when I paste shift notes.</span></li><li><span>Paste the method below, or write your own.</span></li><li><span>Test it in a new chat: paste the <a href="files/messy-shift-notes.txt" target="_blank" rel="noopener">messy notes</a> from the demo kit and just say “Handover note, please.”</span></li></ol>
 <figure class="prompt"><figcaption>Copy this method</figcaption><blockquote>Start with a one-line status: green, amber or red. Then three headings: open issues, customers to call back, stock problems. Bullets only, maximum 12 words each. End with the one thing the next shift must do first.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> It used your format without being told. If not, make the description clearer and test again.</p>
 <label class="ar "><span>A report I rewrite every week that deserves a skill</span><textarea name="p20-skill" dir="auto" rows="2"></textarea></label>
@@ -501,14 +502,14 @@
 <div class="run"><img src="img/orange.png" alt="Orange" width="480" height="480"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · The Nerd · your turn <i>21</i></b></div>
 
 <div class="box "><header><i>6</i><h4>Try the Nerd: complaints report</h4><span class=tag>10 min</span></header>
-<ol class="st"><li><span>Open the sample complaints report from the demo kit and paste the prompt. Notice the CLEAR parts.</span></li><li><span>Ask one follow-up.</span></li><li><span>Check one number: is it really in the report?</span></li></ol>
+<ol class="st"><li><span>Open the sample <a href="files/complaints-report-october.docx" download>complaints report</a> from the demo kit and paste the prompt. Notice the CLEAR parts.</span></li><li><span>Ask one follow-up.</span></li><li><span>Check one number: is it really in the report?</span></li></ol>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>I’m a Care team leader. Summarise this complaints report for my director in 5 bullets, then give me a one-page action plan as a table: issue, action, owner, deadline. Flag anything you’re not sure about.</blockquote></figure>
 <figure class="prompt"><figcaption>Follow-up</figcaption><blockquote>Turn the actions into a checklist I can print.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> Pick one number. Is it really in the report?</p>
 <label class="ar "><span>What I had to correct</span><textarea name="p21-fix" dir="auto" rows="2"></textarea></label>
 </div>
 <div class="box "><header><i>7</i><h4>Your sheet, explained (Excel)</h4><span class=tag>Try it now</span></header>
-<p>Upload the demo-kit file “KPI sheet”.</p>
+<p>Upload the demo-kit <a href="files/kpi-sheet.xlsx" download>KPI sheet</a>.</p>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>This is my branch’s weekly KPI sheet. Which week was worst and why? Draw a chart of wait time against complaints. Then give me the file back with a new column that flags any week under 95% of target.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> One number Claude gives against the sheet, e.g. W42 at 90.5% of target.</p>
 </div>
@@ -550,7 +551,7 @@
 </div>
 <div class="box "><header><h4>It reads your files too</h4></header>
 <p>Upload a sheet, PDF or photo with <b>+</b>. It suggests Analyze, Clean, Find anomalies. It reads a photo of a paper form into a table.</p>
-<figure class="prompt"><figcaption>Try it now · same sheet as the Nerd</figcaption><blockquote>Here is my branch’s weekly KPI sheet. Which week was worst and why? Show it as a chart, and tell me exactly which numbers you used.</blockquote></figure>
+<figure class="prompt"><figcaption>Try it now · <a href="files/kpi-sheet.xlsx" download>KPI sheet</a></figcaption><blockquote>Here is my branch’s weekly KPI sheet. Which week was worst and why? Show it as a chart, and tell me exactly which numbers you used.</blockquote></figure>
 </div>
 <p class="foot">Seen on a free account, November 2026. Image and upload limits change often. Use a personal account for today’s exercises unless Orange IT has approved ChatGPT for work accounts.</p>
 </section>
@@ -568,7 +569,7 @@
 <div class="box "><header><i>2</i><h4>Make the Family Share poster (Canva)</h4><span class=tag>10 min</span></header>
 <ol class="st"><li><span>Connect Canva with a personal Canva account (<a href="#p22">page 22</a>).</span></li><li><span>In a new chat: + → Canva, then paste the prompt.</span></li><li><span>Choose the best design and open it in Canva.</span></li><li><span>Change the price to 399 EGP yourself, as if the offer changed.</span></li></ol>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Make an A4 poster for my branch team about the new Family Share offer: 40 GB shared by up to 4 lines, 390 EGP a month. Orange and black, friendly, big headline. Add one line: Ask me how to set it up in 2 minutes.</blockquote></figure>
-<p class="ck"><b>✓ Check</b> Every fact on the poster matches the offer sheet in the demo kit. Spelling is right.</p>
+<p class="ck"><b>✓ Check</b> Every fact on the poster matches the <a href="files/offer-sheet.xlsx" download>offer sheet</a> in the demo kit. Spelling is right.</p>
 </div>
 <div class="box "><header><i>3</i><h4>Build a project for team messages</h4><span class=tag>8 min</span></header>
 <ol class="st"><li><span>Start a new project: “Team messages”.</span></li><li><span>Add instructions: who your team is, your tone, and to always give Arabic and English.</span></li><li><span>Ask for this week’s message with the prompt.</span></li><li><span>Ask again in a new chat in the project: it already knows your team and tone.</span></li></ol>
@@ -591,7 +592,7 @@
 <span class=tag>Keep these</span></div>
 <p class="lead">Every recipe is the same: <b>right tool, clear prompt, your check.</b></p>
 <div class="box redh"><header><i>1</i><h4>Summarise a long report</h4><span class=tag>51 of you asked <em>The Nerd</em></span></header>
-<ol class="st"><li><span>Click <b>+</b> and upload the report (demo kit: “Complaints report”).</span></li><li><span>Paste the prompt. Say <b>who</b> the summary is for.</span></li><li><span>Ask a follow-up: “What would my director ask next?”</span></li></ol>
+<ol class="st"><li><span>Click <b>+</b> and upload the report (demo kit: <a href="files/complaints-report-october.docx" download>complaints report</a>).</span></li><li><span>Paste the prompt. Say <b>who</b> the summary is for.</span></li><li><span>Ask a follow-up: “What would my director ask next?”</span></li></ol>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Read the attached report. Give me: a 5-bullet summary for my director, the 3 numbers that matter most, and 2 questions I should ask the care team. For every number, tell me which section it comes from.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> Find each number in the report yourself. If one isn’t there, don’t use it.</p>
 </div>
@@ -605,7 +606,7 @@
 <div class="run"><img src="img/orange.png" alt="Orange" width="480" height="480"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Your top needs <i>25</i></b></div>
 
 <div class="box redh"><header><i>3</i><h4>Write the email you’d sign</h4><span class=tag>40 of you asked <em>The Nerd + The Artist</em></span></header>
-<ol class="st"><li><span>Paste the draft, or bullet points of what you want to say (demo kit: “Late delivery email”).</span></li><li><span>Say the <b>tone</b>, the <b>length</b> and the <b>ask</b>.</span></li><li><span>Ask for two versions and pick one.</span></li></ol>
+<ol class="st"><li><span>Paste the draft, or bullet points of what you want to say (demo kit: <a href="files/late-delivery-email.txt" target="_blank" rel="noopener">late-delivery email</a>).</span></li><li><span>Say the <b>tone</b>, the <b>length</b> and the <b>ask</b>.</span></li><li><span>Ask for two versions and pick one.</span></li></ol>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Rewrite this email to the warehouse: firm but polite, one clear request with a deadline of Thursday 12:00, under 100 words. Give me two versions: English and Arabic. Here is my draft: …</blockquote></figure>
 <p class="ck"><b>✓ Check</b> Would you sign it? Check every name, date and promise. Never paste customer data.</p>
 </div>
@@ -619,12 +620,12 @@
 <div class="run"><img src="img/orange.png" alt="Orange" width="480" height="480"><span>AI Playbook for First Line Managers · Participant workbook</span><b>Module 2 · Your top needs <i>26</i></b></div>
 
 <div class="box redh"><header><i>5</i><h4>Notes into actions</h4><span class=tag>37 of you asked <em>The Secretary + The Nerd</em></span></header>
-<ol class="st"><li><span>Online meeting? The <b>Secretary</b> (Otter, Fireflies, or Copilot in Teams if Orange has the licence) can take notes, if IT allows.</span></li><li><span>In the room? Type rough notes, or take a photo of the whiteboard.</span></li><li><span>Give them to the <b>Nerd</b> with the prompt (demo kit: “Messy shift notes”).</span></li></ol>
+<ol class="st"><li><span>Online meeting? The <b>Secretary</b> (Otter, Fireflies, or Copilot in Teams if Orange has the licence) can take notes, if IT allows.</span></li><li><span>In the room? Type rough notes, or take a photo of the whiteboard.</span></li><li><span>Give them to the <b>Nerd</b> with the prompt (demo kit: <a href="files/messy-shift-notes.txt" target="_blank" rel="noopener">messy shift notes</a>).</span></li></ol>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Here are my rough notes from today’s team meeting. Turn them into: decisions made, an action table (action, owner, deadline), and open questions. Don’t add anything that isn’t in the notes; mark anything unclear with [?].</blockquote></figure>
 <p class="ck"><b>✓ Check</b> Every action has an owner and a deadline. Fix each [?] before you send it.</p>
 </div>
 <div class="box redh"><header><i>6</i><h4>Your KPIs as a dashboard</h4><span class=tag>36 of you asked <em>The Nerd</em></span></header>
-<ol class="st"><li><span>Upload the KPI sheet (demo kit: “KPI sheet”).</span></li><li><span>Ask for a dashboard: Claude builds a page you can click through.</span></li><li><span>Ask what to <b>prioritise</b>, and why, using the numbers.</span></li></ol>
+<ol class="st"><li><span>Upload the KPI sheet (demo kit: <a href="files/kpi-sheet.xlsx" download>KPI sheet</a>).</span></li><li><span>Ask for a dashboard: Claude builds a page you can click through.</span></li><li><span>Ask what to <b>prioritise</b>, and why, using the numbers.</span></li></ol>
 <figure class="prompt"><figcaption>Copy this prompt</figcaption><blockquote>Using the attached KPI sheet, build a one-page interactive dashboard: cards for this week vs the 8-week average, a trend chart for each KPI, and a red flag on any week below 95% of target. Then suggest my top 2 priorities and explain why, using the numbers.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> Check one number on the dashboard against the sheet, e.g. W45 customers served: 1,190.</p>
 </div>
@@ -680,7 +681,7 @@
 </div>
 </div>
 <div class="box strong"><header><h4>Station · Ask the procedure</h4><span class=tag>5 min</span></header>
-<ol class="st"><li><span>Open <b>notebook.google.com</b> → Create notebook.</span></li><li><span>Add the demo-kit <b>Returns procedure</b> and <b>Offer sheet</b>.</span></li><li><span>Ask the question below.</span></li><li><span>Point at the number: does it lead to the right section?</span></li></ol>
+<ol class="st"><li><span>Open <b>notebook.google.com</b> → Create notebook.</span></li><li><span>Add the demo-kit <a href="files/returns-procedure.docx" download>returns procedure</a> and <a href="files/offer-sheet.xlsx" download>offer sheet</a>.</span></li><li><span>Ask the question below.</span></li><li><span>Point at the number: does it lead to the right section?</span></li></ol>
 <figure class="prompt"><figcaption>Ask this</figcaption><blockquote>Up to what amount can a cash refund be made without the branch manager?</blockquote></figure>
 <p class="ck"><b>✓ Check</b> Expected: <b>5,000 EGP</b>, linked to Section 2. Then try one Studio button.</p>
 </div>
@@ -863,7 +864,7 @@
 </div>
 </div>
 <div class="box strong"><header><h4>Station · Try it with your work account · optional</h4><span class=tag>5 min</span></header>
-<ol class="st"><li><span>Open <b>copilot.cloud.microsoft</b> and sign in with your Orange email.</span></li><li><span>Check for the <b>shield</b>.</span></li><li><span>Upload the demo-kit <b>complaints report</b>.</span></li><li><span>Ask the question below.</span></li></ol>
+<ol class="st"><li><span>Open <b>copilot.cloud.microsoft</b> and sign in with your Orange email.</span></li><li><span>Check for the <b>shield</b>.</span></li><li><span>Upload the demo-kit <a href="files/complaints-report-october.docx" download>complaints report</a>.</span></li><li><span>Ask the question below.</span></li></ol>
 <figure class="prompt"><figcaption>Ask this</figcaption><blockquote>Give me the 3 key points from this report and one action for a branch manager.</blockquote></figure>
 <p class="ck"><b>✓ Check</b> No Copilot on your account? Watch the trainer’s demo instead.</p>
 </div>

@@ -15,7 +15,7 @@ img { display: block; max-width: 100%; } a { color: var(--red-ink); }
 .bar { position: sticky; top: 0; z-index: 9; display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: var(--bar); padding: .375rem .75rem; background: var(--ink); color: #fff; }
 .bar label { flex: 0 1 25rem; min-width: 0; }
 .bar select { width: 100%; margin: 0; }
-.bar #prev, .bar #next { width: 2.75rem; padding: 0; font-size: 1.5rem; }
+.bar #prev, .bar #next { flex: none; width: 2.75rem; padding: 0; font-size: 1.5rem; }
 #status { font-size: .8125rem; color: #ddd8d8; }
 button { font: 600 .9375rem/1.2 'Inter', Arial, sans-serif; min-height: 2.75rem; padding: .5rem 1rem; color: var(--ink); background: #fff; border: 1px solid var(--ink); border-radius: 5px; cursor: pointer; white-space: nowrap; }
 button:hover { background: var(--ink); color: #fff; }
@@ -108,6 +108,11 @@ address { display: grid; gap: .4rem; border-top: 5px solid var(--red); padding-t
 /* AI does it, AI helps, you only */
 .d { display: inline-block; width: .8em; height: .8em; border: 2px solid currentColor; border-radius: 50%; vertical-align: -.05em; } .d.f { background: currentColor; } .d.h { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
 
+/* Session files */
+.fh { display: flex; align-items: center; justify-content: space-between; gap: 1rem; } .btn { background: var(--red-ink); color: #fff; border-radius: 5px; padding: .6rem .9rem; font-weight: 700; font-size: .875rem; text-decoration: none; }
+.files { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; } .files li { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; border-bottom: 1px solid #ddd; padding: .5rem 0; margin: 0; } .files a { font-weight: 700; color: var(--red-ink); } .files span { color: var(--muted); font-size: .8125rem; text-align: right; }
+.fbtn { color: #fff; font-weight: 700; font-size: .875rem; padding: .6rem .5rem; white-space: nowrap; }
+
 /* One-off pieces */
 .tl { display: flex; align-items: baseline; gap: .6rem; min-height: 2rem; color: var(--ink); text-decoration: none; } .tl span { display: flex; flex: 1; gap: .6rem; align-items: baseline; } .tl span::after { content: ''; flex: 1; border-bottom: 1px dashed #b5aeb0; } .tl i { font-weight: 800; color: var(--red-ink); } .tl:hover span { color: var(--red-ink); } nav h3 { margin: 1.5rem 0 .25rem; }
 .part { display: flex; gap: .9rem; align-items: center; color: var(--muted); text-decoration: none; } .part > * + * { margin: 0; } .part:hover { border-color: var(--red-ink); } .part b { display: block; color: var(--ink); } .part i { flex: none; width: 2.75rem; height: 2.75rem; border: 2px solid var(--ink); border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: var(--ink); }
@@ -136,7 +141,7 @@ table { width: 100%; border-collapse: collapse; } td, th { text-align: left; ver
 .acts { display: flex; gap: .7rem; flex-wrap: wrap; }
 
 @media (max-width: 46rem) {
-  .bar { justify-content: flex-start; } #status { display: none; } #status.warn { display: block; }
+  .bar { justify-content: flex-start; } .bar .main { display: none; } .bar label { flex: 1; } #status { display: none; } #status.warn { display: block; }
   .page { min-height: 0; margin: .75rem 0; padding: 1.5rem 1.1rem 2rem; } .page.full { padding: 0; }
   .run span { display: none; } .run { justify-content: flex-end; }
   h2 { font-size: 1.9rem; }
@@ -155,7 +160,9 @@ table { width: 100%; border-collapse: collapse; } td, th { text-align: left; ver
   .smart .h { display: none; } .smart > div { grid-template-columns: 1fr; } .smart span { border-left: 0; padding: .4rem .6rem; } .smart span:has(textarea) { padding: .4rem .6rem; } .smart span::before { content: attr(data-h); display: block; font-weight: 700; font-style: normal; font-size: .8125rem; color: var(--red-ink); } .smart textarea { min-height: 3rem; font-size: 1rem; }
 }
 
+@media (max-width: 640px) { .files { grid-template-columns: 1fr; } .files li { padding: .7rem 0; } }
 @media print {
+  .fh .btn { display: none; }
   @page { size: A4; margin: 0; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html { font-size: 11.6px; } body { background: #fff; }
