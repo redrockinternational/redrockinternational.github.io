@@ -12,7 +12,7 @@
 </head>
 <body>
 <div class="bar"><button type="button" id="prev" aria-label="Previous page">‹</button><label><span class="vh">Go to page</span><select id="go"><option value="1">1 · Cover</option><option value="2">2 · Table of contents</option><option value="3">3 · Who we are</option><option value="4">4 · Our methodology</option><option value="5">5 · How to use this workbook</option><option value="6">6 · Module 1: Understanding GenAI</option><option value="7">7 · Six ideas to keep</option><option value="8">8 · A prompt is a brief, not a question</option><option value="9">9 · Your tasks: bad vs good</option><option value="10">10 · Your tasks 4 to 6</option><option value="11">11 · Your tasks 7 and 8, and fix your own</option><option value="12">12 · Five rules and your own CLEAR prompt</option><option value="13">13 · Module 1: four things to keep</option><option value="14">14 · Module 2: Meet your AI team</option><option value="15">15 · Your AI team</option><option value="16">16 · Slice it. Test it. Cast it.</option><option value="17">17 · Your turn: slice your own task</option><option value="18">18 · The Nerd · Claude</option><option value="19">19 · The Nerd: tasks 1 to 3</option><option value="20">20 · The Nerd: tasks 4 and 5</option><option value="21">21 · The Nerd: complaints report and Excel</option><option value="22">22 · The Artist · ChatGPT</option><option value="23">23 · The Artist: your turn</option><option value="24">24 · Six needs, six recipes</option><option value="25">25 · Recipes 3 and 4</option><option value="26">26 · Recipes 5 and 6</option><option value="27">27 · Your turn: pick two recipes</option><option value="28">28 · The Librarian · Gemini Notebook</option><option value="29">29 · The Journalist · Perplexity</option><option value="30">30 · The Designer · Gamma</option><option value="31">31 · The Secretary · Otter</option><option value="32">32 · The Office Colleague · Copilot</option><option value="33">33 · The Scout · Apollo</option><option value="34">34 · Module 2: four things to keep</option><option value="35">35 · Module 3: Use it safely</option><option value="36">36 · Three things that go wrong</option><option value="37">37 · The red line and four questions</option><option value="38">38 · Scenario cards A to H</option><option value="39">39 · Module 4: Bring your team</option><option value="40">40 · Four stages, 30 days</option><option value="41">41 · Micro-sprints, experiments, momentum</option><option value="42">42 · Leading through AI: three scenarios</option><option value="43">43 · Your 30-day plan</option><option value="44">44 · My SMART goals</option><option value="45">45 · One commitment and take-home card</option><option value="46">46 · My notes</option><option value="47">47 · AI Startup Sprint: the brief</option><option value="48">48 · AI Startup Sprint: your pitch</option></select></label>
-<button type="button" id="next" aria-label="Next page">›</button><span id="status" role="status"></span><a class="fbtn" href="#files">Files</a><button type="button" class="main" data-print>Save as PDF</button></div>
+<button type="button" id="next" aria-label="Next page">›</button><span id="status" role="status"></span><a class="fbtn" href="#files">Files</a><button type="button" class="main" data-pdf>Save as PDF</button></div>
 <form id="workbook" autocomplete="off">
 <main>
 <section class="page cover" id="p1" aria-label="Page 1">
@@ -57,7 +57,7 @@
 <h4>Write</h4><p>Worksheets for the tasks you do on your own. They save by themselves.</p>
 </div>
 <div class="box num"><p class="k">4</p>
-<h4>Keep</h4><p>Save it all as a PDF at the end, with your answers in it.</p>
+<h4>Keep</h4><p data-keep>Save it as a PDF with your answers in it. You can keep typing in it offline.</p>
 </div>
 </div>
 <h3>Today, in five parts</h3>
@@ -66,7 +66,7 @@
 <p>Every task uses these made-up files for a fictional Branch 07. Safe to use in any tool.</p>
 <ul class="files"><li><a href="files/late-delivery-email.txt" target="_blank" rel="noopener">Late-delivery email</a><span>Text · pages 19, 25</span></li><li><a href="files/shift-report-sunday.docx" download>Shift report: Sunday</a><span>Word · page 19</span></li><li><a href="files/shift-report-monday.docx" download>Shift report: Monday</a><span>Word · page 19</span></li><li><a href="files/shift-report-tuesday.docx" download>Shift report: Tuesday</a><span>Word · page 19</span></li><li><a href="files/standing-instructions.txt" target="_blank" rel="noopener">Standing instructions</a><span>Text · page 19</span></li><li><a href="files/offer-sheet.xlsx" download>Offer sheet</a><span>Excel · pages 19, 23, 28</span></li><li><a href="files/returns-procedure.docx" download>Returns procedure</a><span>Word · pages 19, 28</span></li><li><a href="files/messy-shift-notes.txt" target="_blank" rel="noopener">Messy shift notes</a><span>Text · pages 20, 26</span></li><li><a href="files/complaints-report-october.docx" download>Complaints report</a><span>Word · pages 21, 24, 32</span></li><li><a href="files/kpi-sheet.xlsx" download>KPI sheet</a><span>Excel · pages 21, 22, 26</span></li></ul>
 <h3>Where your answers go</h3>
-<p>They are saved in this browser, on this device only. Nobody else can see them, and they won’t appear on another phone or laptop.</p>
+<p data-where>They are saved in this browser, on this device only. Nobody else can see them, and they won’t appear on another phone or laptop.</p>
 <div class="dark"><p class="k">One rule for the whole day</p>
 <p class="big">Use only the demo kit or made-up data. Never paste customer, employee or confidential Orange data into any AI tool.</p>
 <p>Orange’s own information security policy always comes first.</p>
@@ -1300,8 +1300,8 @@
 </div>
 </div>
 <div class="box redh"><header><h4>Thank you</h4></header>
-<p>Keep this workbook. Every prompt in it still works next week, on your own tasks. On a shared laptop, clear your answers before you leave.</p>
-<div class="acts"><button type="button" class="main" data-print>Save as PDF</button><button type="button" id="wipe">Clear my answers</button></div>
+<p data-keep>Save your workbook as a PDF. Your answers go with it, and you can keep typing in it offline. On a shared laptop, clear your answers before you leave.</p>
+<div class="acts"><button type="button" class="main" data-pdf>Save as PDF</button><button type="button" data-print>Print</button><button type="button" id="wipe">Clear my answers</button></div>
 </div>
 </section>
 <section class="page " id="p46" aria-label="Page 46">
@@ -1396,6 +1396,6 @@
 </main>
 </form>
 <datalist id="team"><option value="Me"><option value="The Nerd"><option value="The Artist"><option value="The Librarian"><option value="The Journalist"><option value="The Designer"><option value="The Secretary"><option value="The Office Colleague"><option value="The Scout"></datalist>
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
